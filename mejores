@@ -312,7 +312,7 @@ http://206.62.161.192:8000/play/a0f7/index.m3u8
 http://167.250.223.26:9998/play/a02u/index.m3u8
 #EXTINF:-1 tvg-id="Canal 11" tvg-name="Canal 11" tvg-logo="https://i.ibb.co/ymKfX76k/teleamazonas.jpg" group-title="Guatemala",Canal 11
 http://167.250.223.26:9998/play/a01u/index.m3u8
-EXTINF:-1 tvg-id="Canal 13" tvg-name="Canal 13" tvg-logo="https://i.ibb.co/Cp6369bn/images-2.png" group-title="Guatemala",Canal 13
+#EXTINF:-1 tvg-id="Canal 11" tvg-name="Canal 13" tvg-logo="https://i.ibb.co/Cp6369bn/images-2.png" group-title="Guatemala",Cana13
 http://167.250.223.26:9998/play/a01t/index.m3u8
 
 
