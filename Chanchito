@@ -157,22 +157,22 @@ http://192.141.98.91:8000/play/a1ls/index.m3u8
 http://45.70.168.162:12367/play/a00z/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/VqrVbSH/descarga-2.png" group-title="pelicula sd",Adult Swim
 http://45.224.150.120:8000/play/a0ug/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE HISPANO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3LY64fG/images-2.jpg" group-title="pelicula sd",CINE HISPANO
 http://38.156.13.106:8888/play/a06f/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",1CINE HISPANO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3LY64fG/images-2.jpg" group-title="pelicula sd",1CINE HISPANO
 http://167.250.133.214:8000/play/a02a
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",2CINE HISPANO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/q3LY64fG/images-2.jpg" group-title="pelicula sd",2CINE HISPANO
 http://38.156.13.106:8888/play/a06f/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dQBJGr8/images-3.jpg" group-title="pelicula sd",CINE FAMILIAR
+http://167.250.133.214:8000/play/a029
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7dQBJGr8/images-3.jpg" group-title="pelicula sd",CINE FAMILIAR
+http://38.250.175.16:2220/play/a03w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2JGGStF/images-1.jpg" group-title="pelicula sd",CINE PREMIUM
+http://38.156.13.106:8888/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2JGGStF/images-1.jpg" group-title="pelicula sd",CINE PREMIUM
+http://167.250.133.214:8000/play/a02b
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE LATINO
 http://38.156.13.106:8888/play/a07p/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE FAMILIAR
-http://167.250.133.214:8000/play/a029
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE FAMILIAR
-http://38.250.175.16:2220/play/a03w/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE PREMIUM
-http://38.156.13.106:8888/play/a05m/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE PREMIUM
-http://167.250.133.214:8000/play/a02b
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Tc2H95H/images-1.jpg" group-title="pelicula sd",CINECANAL
 http://38.156.13.106:8888/play/a072/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Tc2H95H/images-1.jpg" group-title="pelicula sd",Cinecanal
@@ -226,25 +226,25 @@ http://38.156.13.106:8888/play/a07c/index.m3u8
 http://38.156.13.106:8888/play/a01v/index.m3u8
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",MULTI PREMIER
 http://38.156.13.106:8888/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Sony Movies
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Hh3jt7j/descarga-8.jpg" group-title="pelicula sd",Sony Movies
 http://38.156.13.106:8888/play/a031/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",SonyY
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Hh3jt7j/descarga-8.jpg" group-title="pelicula sd",SonyY
 http://45.70.168.162:12367/play/a028/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Lnh4WZz/descarga-1.jpg" group-title="pelicula sd",Space
 http://45.70.168.162:12367/play/a010/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",SPACE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Lnh4WZz/descarga-1.jpg" group-title="pelicula sd",SPACE
 http://38.156.13.106:8888/play/a00c/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DMVBx6p/descarga-5.png" group-title="pelicula sd",STAR Channel
 http://45.70.168.162:12367/play/a006/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DMVBx6p/descarga-5.png" group-title="pelicula sd",1STAR Channel
 http://192.141.98.91:8000/play/a1t4/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1yMy9Yh/images-2.jpg" group-title="pelicula sd",TNT
 http://45.70.168.162:12367/play/a01z/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1yMy9Yh/images-2.jpg" group-title="pelicula sd",TNT
 http://38.156.13.106:8888/play/a00a/index.m3u8
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT SERIES
 http://38.156.13.106:8888/play/a00e/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TCM
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1YgP7JpF/images-1.png" group-title="pelicula sd",TCM
 http://38.156.13.106:8888/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FMH 
 http://38.156.13.106:8888/play/a01g/index.m3u8
