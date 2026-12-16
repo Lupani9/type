@@ -1,287 +1,2099 @@
-#EXTM3U
-#EXTINF:-1 tvg-id="DTV" tvg-name="DTV" tvg-logo="https://i.ibb.co/fGM0shSH/images.png" group-title="Pelicula",A&E
-http://38.137.192.250:8000/play/a0c9
-#EXTINF:-1 tvg-id="SKy" tvg-name="SKY" tvg-logo="https://i.ibb.co/8685W2J/images-1.png" group-title="Pelicula",AMC
-http://45.5.118.152:8000/play/a08f/index.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="https://i.ibb.co/HrHdMcy/images-1.jpg" group-title="Pelicula",AXN
-http://206.62.161.243:8000/play/AXN
-#EXTINF:-1 tvg-id="A3Series" tvg-name="A3 Series" tvg-logo="https://i.ibb.co/DtLH8hK/descarga-1.png" group-title="Entretenimiento",A3 Series
-http://200.121.48.5:8081/play/a0jr/index.m3u8
-#EXTINF:-1 tvg-id="Antena 3" tvg-name="Antena 3" tvg-logo="https://i.ibb.co/kXrHgpz/descarga-3.png" group-title="Entretenimiento",Antena 3 
-http://170.231.55.178:9001/play/a00e
-#EXTINF:-1 tvg-id="A+" tvg-name="A+" tvg-logo="https://i.ibb.co/XJFFxmk/descarga-1.png" group-title="Entretenimiento",A+
-http://170.231.55.178:9001/play/a00e
-#EXTINF:-1 tvg-id="Azteca Uno" tvg-name="Azteca Uno" tvg-logo="https://i.ibb.co/Q7Q7HZ0J/descarga-7.png" group-title="Mexico",Azteca uno
-http://45.189.62.33:8001/play/a02u/index.m3u8
-#EXTINF:-1 tvg-id="Az Corazon" tvg-name="Az Corazon" tvg-logo="https://i.ibb.co/GtmqC5y/descarga-49.png" group-title="Mexico",Az Corazon
-http://170.231.55.178:9001/play/a00e
-#EXTINF:-1 tvg-id="Az Cinema" tvg-name="Az Cinema" tvg-logo="https://i.ibb.co/NTM9p8T/descarga-20.jpg" group-title="Mexico",Az Cinema
-http://170.231.55.178:9001/play/a00e
-#EXTINF:-1 tvg-id="Az Clic" tvg-name="Az Clic" tvg-logo="https://i.ibb.co/4gzRC6T/descarga-50.png" group-title="Mexico",Az Clic
-http://170.231.55.178:9001/play/a00e
-#EXTINF:-1 tvg-id="ANT" tvg-name="ANT" tvg-logo="https://i.ibb.co/zrYN9cQ/images-1.png" group-title="Peru",ANT
-https://5c3fb01839654.streamlock.net:1963/iptvantares/liveantarestv/.m3u8
-#EXTINF:-1 tvg-id="America" tvg-name="America" tvg-logo="https://i.ibb.co/L6GsKy2/images.png" group-title="Peru",America
-http://200.121.48.5:8081/play/a09k/index.m3u8
-#EXTINF:-1 tvg-id="America py" tvg-name="America py" tvg-logo="https://i.ibb.co/zGdXV2M/images-2.jpg" group-title="Argentina",America py
-http://167.250.180.251:4001/play/a0ip/index.m3u8
-#EXTINF:-1 tvg-id="ATB" tvg-name="ATB" tvg-logo="https://i.ibb.co/F4NH0Ln/descarga-4.jpg" group-title="Bolivia",ATB
-http://181.115.196.246:777/play/a0db/index.m3u8
-#EXTINF:-1 tvg-id="Atv" tvg-name="Atv" tvg-logo="https://i.ibb.co/fXTwHq9/descarga-24.jpg" group-title="Peru",Atv
-http://200.121.48.5:8081/play/a0cp/index.m3u8
-#EXTINF:-1 tvg-id="Atv +" tvg-name="Atv +" tvg-logo="https://i.ibb.co/SsL2tKf/descarga-25.jpg" group-title="Peru",Atv +
-http://200.121.48.5:8081/play/a0ku/index.m3u8
-#EXTINF:-1 tvg-id="Atv Sur" tvg-name="Atv Sur" tvg-logo="https://i.ibb.co/ZG12J0Q/descarga-32.jpg" group-title="Peru",Atv Sur
-https://d3r5ioyjqcy69v.cloudfront.net/index.m3u8
-#EXTINF:-1 tvg-id="AXN" tvg-name="AXN" tvg-logo="https://i.ibb.co/HrHdMcy/images-1.jpg" group-title="Pelicula",AXN
-http://161.132.112.34:9000/play/a042/index.m3u8
-#EXTINF:-1 tvg-id="Animal Planet" tvg-name="Animal Planet" tvg-logo="https://i.ibb.co/5s0cLJr/images-4.png" group-title="Cultura",Animal Planet
-http://161.132.112.34:9000/play/a03r/index.m3u8
-#EXTINF:-1 tvg-id="BNB" tvg-name="BNB" tvg-logo="https://i.ibb.co/cSVdH7f2/descarga.png" group-title="Peru",BNB
-https://live-evg25.tv360.bitel.com.pe/bitel/bnb/chunks.m3u8
-#EXTINF:-1 tvg-id="Bolivision" tvg-name="Bolivision" tvg-logo="https://i.ibb.co/bQTv1Hg/descarga-30.jpg" group-title="Bolivia",Bolivision
-http://181.115.196.246:777/play/a0d0/index.m3u8
-#EXTINF:-1 tvg-id="Bolivia tv" tvg-name="Bolivia tv" tvg-logo="https://i.ibb.co/3Rd9f4d/descarga-31.jpg" group-title="Bolivia",Bolivia tv
-http://181.115.196.246:777/play/a0ch/index.m3u8
-#EXTINF:-1 tvg-id="Baby tv" tvg-name="Baby tv" tvg-logo="https://i.ibb.co/pQtzKWR/images-1.png" group-title="Dibujo",Baby tv
-http://206.62.161.243:8000/play/baby_tv
-#EXTINF:-1 tvg-id="City" tvg-name="City" tvg-logo="https://i.ibb.co/Qk2kk83/descarga-62.png" group-title="Colombia",City
-http://206.62.161.243:8000/play/CANAL1
-#EXTINF:-1 tvg-id="Cine Ar" tvg-name="Cine Ar" tvg-logo="https://i.ibb.co/RBDMNn4/descarga.png" group-title="Peru",Cine Ar
-http://181.115.196.246:777/play/a0a0/index.m3u8
-#EXTINF:-1 tvg-id="Canal 1" tvg-name="Canal 1" tvg-logo="https://i.ibb.co/cC066kz/images.jpg" group-title="Peru",Canal 1
-http://206.62.161.243:8000/play/CANAL1
-#EXTINF:-1 tvg-id="Canal 5" tvg-name="Canal 5" tvg-logo="https://i.ibb.co/92wFxQ8/Canal-5-M-xico-2007.png" group-title="Mexico",Canal 5
-http://45.177.179.227:8000/play/a02e/index.m3u8
-#EXTINF:-1 tvg-id="Canal 7" tvg-name="Canal 7" tvg-logo="https://i.ibb.co/sQbdzPx/images-3.jpg" group-title="Mexico",Canal 7
-http://45.177.179.227:8000/play/a017/index.m3u8
-#EXTINF:-1 tvg-id="Cable Noticia" tvg-name="Cable Noticia" tvg-logo="https://i.ibb.co/mvnGGy9/descarga-4.png" group-title="Vènezuela",Cable Noticia
-http://190.60.59.67:8000/play/a08j/index.m3u8
-#EXTINF:-1 tvg-id="CHV" tvg-name="CHV" tvg-logo="https://i.ibb.co/7J8V7dV/images-3.png" group-title="Chile",CHV
-http://179.63.36.2:8000/play/a0od/index.m3u8
-#EXTINF:-1 tvg-id="Canal N" tvg-name="Canal N" tvg-logo="https://i.ibb.co/BPMxkFD/images-8.jpg" group-title="Peru",Canal N
-http://200.121.48.5:8081/play/a09m/index.m3u8
-#EXTINF:-1 tvg-id="Caracol" tvg-name="Caracol" tvg-logo="https://i.ibb.co/5gpzkswj/descarga.jpg" group-title="Colombia",Caracol
-http://206.62.161.243:8000/play/CARACOL_HD_2
-#EXTINF:-1 tvg-id="Cartoon Network" tvg-name="Cartoon Network" tvg-logo="https://i.ibb.co/brDYjHx/descarga-23.jpg" group-title="Dibujo",Cartoon Network
-http://206.62.161.243:8000/play/CARTOON_NETWORK
-#EXTINF:-1 tvg-id="Cinecanal" tvg-name="Cinecanal" tvg-logo="https://i.ibb.co/qBjRTwR/images-1.jpg" group-title="Pelicula",Cinecanal
-http://200.121.48.5:8081/play/a0iq/index.m3u8
-#EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax" tvg-logo="https://i.ibb.co/dfQXG8d/descarga-4.png" group-title="Pelicula",Cinemax
-http://200.121.48.5:8081/play/a0kr/index.m3u8
-#EXTINF:-1 tvg-id="Comedy Central" tvg-name="Comedy Central" tvg-logo="https://i.ibb.co/cJR5ch6/descarga-2.png" group-title="Pelicula",Comedy Central
-http://200.121.48.5:8081/play/a0im/index.m3u8
-#EXTINF:-1 tvg-id="Disneyl" tvg-name="Disneyl" tvg-logo="https://i.ibb.co/KKykhRs/descarga-2.png" group-title="Dibujo",Disney
-http://200.121.48.5:8081/play/a0kh/index.m3u8
-#EXTINF:-1 tvg-id="Disney Junior" tvg-name="Disney Junior" tvg-logo="https://i.ibb.co/SJpN047/descarga-57.png" group-title="Dibujo",Disney Junior
-http://190.60.59.67:8000/play/a0bg/index.m3u8
-#EXTINF:-1 tvg-id="DHE" tvg-name="DHE" tvg-logo="https://i.ibb.co/X7D2MM6/descarga-1.png" group-title="Pelicula",DHE
-http://200.121.48.5:8081/play/a0jz/index.m3u8
-#EXTINF:-1 tvg-id="D Pelicula" tvg-name="D Pelicula" tvg-logo="https://i.ibb.co/mtj6MFB/images.png" group-title="Pelicula",D Pelicula
-http://200.121.48.5:8081/play/a0ic/index.m3u8
-#EXTINF:-1 tvg-id="Directv Sport" tvg-name="Directv Sport" tvg-logo="https://i.ibb.co/VpVBs7NT/images.png" group-title="Deporte",Directv sport
-http://200.121.48.5:8081/play/ac5p/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Channel" tvg-name="Discovery Channel" tvg-logo="https://i.ibb.co/vCHHH93V/descarga-1.jpg" group-title="Cultura",Discovery Channel
-http://200.121.48.5:8081/play/a0ij/index.m3u8
-#EXTINF:-1 tvg-id="Discovery World" tvg-name="Discovery World" tvg-logo="https://i.ibb.co/RQmSKDx/descarga-5.jpg" group-title="Cultura",Discovery World
-http://200.121.48.5:8081/play/a0jg/index.m3u8
-#EXTINF:-1 tvg-id="Discovery H&H" tvg-name="Discovery H&H" tvg-logo="https://i.ibb.co/88zBkk4/descarga-2.jpg" group-title="Cultura",Discovery H&H
-http://161.132.112.34:9000/play/a04c/index.m3u8
-#EXTINF:-1 tvg-id="Discovery HGTV" tvg-name="Discovery HGTV" tvg-logo="https://i.ibb.co/xf3xH4K/images-2.png" group-title="Cultura",Discovery HGTV
-http://190.90.252.200:16001/play/a0c1/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Turbo" tvg-name="Discovery Turbo" tvg-logo="https://i.ibb.co/FnjPp8c/descarga-32.png" group-title="Cultura",Discovery Turbo
-http://190.216.162.153:8001/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Theater" tvg-name="Discovery Theater" tvg-logo="https://i.ibb.co/FnjPp8c/descarga-32.png" group-title="Cultura",Discovery Theater
-https://i.ibb.co/9HbDNST/descarga-30.png
-#EXTINF:-1 tvg-id="Discovery Scienca" tvg-name="Discovery scienca" tvg-logo="https://i.ibb.co/SDgJfy8/descarga-6.jpg" group-title="Cultura",Discovery scienca
-http://190.216.162.153:8001/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="Discovery Kids" tvg-name="Discovery Kids" tvg-logo="https://i.ibb.co/dkWz8k4/descarga-58.png" group-title="Dibujo",Discovery kids
-http://161.132.112.34:9000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-id="Euro Channel" tvg-name="Euro Channel" tvg-logo="https://i.ibb.co/H46XDPS/descarga-1.png" group-title="Dibujo",Euro Channel
-http://161.132.112.34:9000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-id="Espn 1" tvg-name="Espn 1" tvg-logo="https://i.ibb.co/kyGPL0S/descarga-1.png" group-title="Deporte",Espn 1
-http://200.121.48.5:8081/play/a09p/index.m3u8
-#EXTINF:-1 tvg-id="Espn 2" tvg-name="Espn 2" tvg-logo="https://i.ibb.co/s9gChSv3/descarga.png" group-title="Deporte",Espn 2
-http://200.121.48.5:8081/play/a0kd/index.m3u8
-#EXTINF:-1 tvg-id="Espn 3" tvg-name="Espn 3" tvg-logo="https://i.ibb.co/jgg17Dj/descarga-33.png" group-title="Deporte",Espn 3
-http://200.121.48.5:8081/play/a0jj/index.m3u8
-#EXTINF:-1 tvg-id="Espn 4" tvg-name="Espn 4" tvg-logo="https://i.ibb.co/r203Q3SY/descarga-3.png" group-title="Deporte",Espn 4
-http://200.121.48.5:8081/play/a0iw/index.m3u8
-#EXTINF:-1 tvg-id="E!" tvg-name="E!" tvg-logo="https://i.ibb.co/MShbJpF/descarga-42.png" group-title="Entretenimiento",E!
-http://181.78.4.250:8097/play/a07q/index.m3u8
-#EXTINF:-1 tvg-id="Ecuavisa" tvg-name="Ecuavisa" tvg-logo="https://i.ibb.co/Sn2Sb1q/descarga-3.png" group-title="Ecuador",Ecusvisa
-http://186.148.180.201:1010/play/a0fx/index.m3u8
-#EXTINF:-1 tvg-id="Exitosa" tvg-name="Exitosa" tvg-logo="https://i.ibb.co/KxFzHS4/images-1.jpg" group-title="Peru",Exitosa
-http://179.63.6.12:9000/play/a05d
-#EXTINF:-1 tvg-id="Europa Europa" tvg-name="Europa Europa" tvg-logo="https://i.ibb.co/LzL5bGc/descarga-18.jpg" group-title="Entretenimiento",Europa Europa
-http://200.121.48.5:8081/play/ac1q/index.m3u8
-#EXTINF:-1 tvg-id="El Gourmet" tvg-name="El Gourmet" tvg-logo="https://i.ibb.co/z2R4G7s/images.jpg" group-title="Cultura",El Gourmet
-http://206.62.161.243:8000/play/LA_KALLE
-#EXTINF:-1 tvg-id="Foro" tvg-name="Foro" tvg-logo="https://i.ibb.co/BBWR4y3/descarga-1.png" group-title="Cultura",Foro
-http://45.177.179.227:8000/play/a018/index.m3u8
-#EXTINF:-1 tvg-id="France 24" tvg-name="France 24" tvg-logo="https://i.ibb.co/yn9vr0B/descarga-20.png" group-title="Noticia",France 24
-http://138.36.253.13:8008/play/a024/index.m3u8
-#EXTINF:-1 tvg-id="Food" tvg-name="Food" tvg-logo="https://i.ibb.co/jTdbYK6/descarga-43.png" group-title="Cultura",Food
-http://200.121.48.5:8081/play/a0jx/index.m3u8
-#EXTINF:-1 tvg-id="Fx" tvg-name="Fx" tvg-logo="https://i.ibb.co/XsnkXhs/descarga-51.png" group-title="Pelicula",Fx
-http://206.62.161.243:8000/play/FX
-#EXTINF:-1 tvg-id="Fox" tvg-name="Fox" tvg-logo="https://i.ibb.co/85ZTJct/descarga.jpg" group-title="Deporte",Fox
-http://190.216.162.153:8001/play/a05i/index.m3u8
-#EXTINF:-1 tvg-id="Fox 2" tvg-name="Fox 2" tvg-logo="https://i.ibb.co/17RwgT1/descarga-4.png" group-title="Deporte",Fox 2
-http://190.216.162.153:8001/play/a05j/index.m3u8
-#EXTINF:-1 tvg-id="Fox 3" tvg-name="Fox 3" tvg-logo="https://i.ibb.co/P93gKtZ/descarga.jpg" group-title="Deporte",Fox 3
-http://190.216.162.153:8001/play/a05k/index.m3u8 3
-#EXTINF:-1 tvg-id="Gol Peru" tvg-name="Gol Peru" tvg-logo="https://i.ibb.co/vV4GZph/images-1.png" group-title="Peru",Gol Peru
-http://200.121.48.5:8081/play/da3q/index.m3u8
-#EXTINF:-1 tvg-id="Global" tvg-name="Global" tvg-logo="https://i.ibb.co/jHj9Xk4/descarga-2.jpg" group-title="Peru",Global
-http://200.121.48.5:8081/play/a0ks/index.m3u8
-#EXTINF:-1 tvg-id="Globovision" tvg-name="Globovision" tvg-logo="https://i.ibb.co/jgTTkP3/descarga-28.jpg" group-title="Venezuela",Globovision
-http://200.121.48.5:8081/play/a0ks/index.m3u8
-#EXTINF:-1 tvg-id="Galavision" tvg-name="Galavision" tvg-logo="https://i.ibb.co/TMcyJZM/descarga-27.jpg" group-title="Entretenimiento",Galavision
-http://200.121.48.5:8081/play/a0ks/index.m3u8
-#EXTINF:-1 tvg-id="Golden" tvg-name="Golden" tvg-logo="https://i.ibb.co/J22YM5J/descarga-19.png" group-title="Pelicula",Golden
-http://161.132.112.34:9000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="Golden Plus" tvg-name="Golden Plus" tvg-logo="https://i.ibb.co/twgfPD9T/descarga-5.jpg" group-title="Pelicula",Golden Plus
-http://www.cablediversion.com:8001/play/a01s/index.m3u8
-#EXTINF:-1 tvg-id="Golden Edge" tvg-name="Golden Edge" tvg-logo="https://i.ibb.co/6w1hSgz/descarga-7.jpg" group-title="Pelicula",Golden Edge
-http://45.189.62.33:8001/play/a02n/index.m3u8
-#EXTINF:-1 tvg-id="Golden Premier" tvg-name="Golden Premier" tvg-logo="https://i.ibb.co/02MPVnJ/descarga-1.jpg" group-title="Pelicula",Golden Premier
-http://161.132.112.34:9000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="Hola TV" tvg-name="Hola TV TV" tvg-logo="https://i.ibb.co/HqD2Jk4/descarga-44.png" group-title="Entrenimiento",Hola TV
-http://200.121.48.5:8081/play/a0jp/index.m3u8
-#EXTINF:-1 tvg-id="HBO Family" tvg-name="HBO Family" tvg-logo="https://i.ibb.co/Z1vQ23F/descarga-3.png" group-title="Pelicula",HBO Family
-http://190.60.59.67:8000/play/a0bj/index.m3u8
-#EXTINF:-1 tvg-id="HBO" tvg-name="HBO" tvg-logo="https://i.ibb.co/d6bLc4G/images-1.png" group-title="Pelicula", HBO 
-http://190.60.59.67:8000/play/a094/index.m3u8
-#EXTINF:-1 tvg-id="HBO 2" tvg-name="HBO 2" tvg-logo="https://i.ibb.co/4tSFrNg/images-3.jpg" group-title="Pelicula", HBO  2
-http://190.60.59.67:8000/play/a09n/index.m3u8
-#EXTINF:-1 tvg-id="HBO plus" tvg-name="HBO plus" tvg-logo="https://i.ibb.co/WBNBg4F/images-4.jpg" group-title="Pelicula", HBO  plus
-http://209.45.62.52:8000/play/a0dv/index.m3u8
-#EXTINF:-1 tvg-id="HBO pop" tvg-name="HBO pop" tvg-logo="https://i.ibb.co/mFg1MYrX/descarga-2.png" group-title="Pelicula", HBO  pop
-http://209.45.62.52:8000/play/a0b0/index.m3u8
-#EXTINF:-1 tvg-id="HBO mundi" tvg-name="HBO mundi" tvg-logo="https://i.ibb.co/HhPcqB3/descarga-6.png" group-title="Pelicula", HBO  mundi
-http://209.45.62.52:8000/play/a0eb/index.m3u8
-#EXTINF:-1 tvg-id="HBO xtreme" tvg-name="HBO xtreme" tvg-logo="https://i.ibb.co/w79VqHh/descarga-5.png" group-title="Pelicula", HBO  xtreme
-http://209.45.62.52:8000/play/a0dv/index.m3u8
-#EXTINF:-1 tvg-id="HGTV" tvg-name="HGTV" tvg-logo="https://i.ibb.co/xf3xH4K/images-2.png" group-title="Cultura",HGTV
-http://161.132.112.34:9000/play/a03t/index.m3u8
-#EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://i.ibb.co/pPPBvrg/descarga-12.jpg" group-title="Cultura",History
-http://161.132.112.34:9000/play/a03t/index.m3u8
-#EXTINF:-1 tvg-id="Ipe" tvg-name="Ipe" tvg-logo="https://i.ibb.co/DfY0QmR/images.png" group-title="Peru",Ipe
-http://38.56.113.170:8000/play/a02e/index.m3u8
-#EXTINF:-1 tvg-id="ID" tvg-name="ID" tvg-logo="https://i.ibb.co/QkwcCNH/descarga-16.png" group-title="Cultura",ID
-http://161.132.112.34:9000/play/a043/index.m3u8
-#EXTINF:-1 tvg-id="Karibeña" tvg-name="karibeña" tvg-logo="https://i.ibb.co/Kj3Xgnr8/images-1.jpg" group-title="Peru",Karibeña
-https://live-evg25.tv360.bitel.com.pe/bitel/karibe%C3%B1atv/chunks.m3u8
-#EXTINF:-1 tvg-id="Kanal Drama" tvg-name="kanal Drama" tvg-logo="https://i.ibb.co/z5q73hK/logo-bottom2.png" group-title="Novela",Kanal Drama
-http://190.216.162.153:8001/play/a07r/index.m3u8
-#EXTINF:-1 tvg-id="Las Estrellas" tvg-name="las Estrellas" tvg-logo="https://i.ibb.co/Nm4Qn7p/descarga-48.png" group-title="Mexico",Las Estrellas
-http://161.132.112.34:9000/play/a04x/index.m3u8
-#EXTINF:-1 tvg-id="La Red" tvg-name="la Red" tvg-logo="https://i.ibb.co/DrhfCDY/descarga-63.png" group-title="Chile",La Red
-http://200.121.48.5:8081/play/a0js/index.m3u8
-#EXTINF:-1 tvg-id="La Liga 1" tvg-name="la Liga 1" tvg-logo="https://i.ibb.co/18V9dbX/descarga-2.png" group-title="Deporte",La Liga 1
-http://38.187.11.144:8000/play/a07l
-#EXTINF:-1 tvg-id="La Tele" tvg-name="la Tele" tvg-logo="https://i.ibb.co/KqZRnb2/descarga-1.jpg" group-title="Peru",La Tele
-http://38.187.11.144:8000/play/a07l
-#EXTINF:-1 tvg-id="Latina" tvg-name="latina" tvg-logo="https://i.ibb.co/nDhPmjj/descarga-60.png" group-title="Peru",Latina
-http://161.132.112.34:9000/play/a05s/index.m3u8
-#EXTINF:-1 tvg-id="Life Time" tvg-name="life time" tvg-logo="https://i.ibb.co/GxYvGX9/descarga-47.png" group-title="Entretenimiento",Life Time
-http://190.90.252.200:16001/play/a0c9/index.m3u8
-#EXTINF:-1 tvg-id="Love Nature" tvg-name="Love Nature" tvg-logo="https://i.ibb.co/7nGnq7h/descarga-2.jpg" group-title="Cultura",Love Nature
-http://190.60.59.67:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://i.ibb.co/FVt87nz/descarga-53.png" group-title="Dibujo",Nickelodeon
-http://200.121.48.5:8081/play/ac0q/index.m3u8
-#EXTINF:-1 tvg-id="Nick Junior" tvg-name="Nick Junior" tvg-logo="https://i.ibb.co/g30f4vp/descarga-22.jpg" group-title="Dibujo",Nick Junior
-http://190.102.139.129:8090/play/a0c5
-#EXTINF:-1 tvg-id="Nat Geo" tvg-name="Nat Geo" tvg-logo="https://i.ibb.co/CwktPmr/descarga.png" group-title="Cultura",Nat Geo
-http://200.121.48.5:8081/play/a0io/index.m3u8
-#EXTINF:-1 tvg-id="Oriental TV" tvg-name="TV Orienttal TV" tvg-logo="https://i.ibb.co/bmLK68F/descarga-2.jpg" group-title="Peru",Oriental TV
-https://eu1.servers10.com:8081/8180/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Panamericana" tvg-name="Panamericana" tvg-logo="https://i.ibb.co/KNSJXdS/images.jpg" group-title="Peru",Panamericana
-http://200.121.48.5:8081/play/a09l/index.m3u8
-#EXTINF:-1 tvg-id="Paramount" tvg-name="Paramount" tvg-logo="https://i.ibb.co/tZYcjTS/descarga-56.png" group-title="Pelicula",Paramount
-http://200.121.48.5:8081/play/a0ih/index.m3u8
-#EXTINF:-1 tvg-id="Perú Channel" tvg-name="Perú Channel" tvg-logo="http://www.cablediversion.com:8001/play/a01s/index.m3u8" group-title="Peru",Perú Channel
-http://161.132.112.34:9000/play/sdwa/index.m3u8
-#EXTINF:-1 tvg-id="RT" tvg-name="RT" tvg-logo="https://i.ibb.co/q19q77g/descarga-22.png" group-title="Noticia",RT
-http://45.189.62.33:8001/playlist.m3u8
-#EXTINF:-1 tvg-id="RCN" tvg-name="RCN" tvg-logo="https://i.ibb.co/yNVKnw3/images-1.png" group-title="Colombia",RCN
-http://206.62.161.243:8000/play/RCN
-#EXTINF:-1 tvg-id="RPP" tvg-name="RPP" tvg-logo="https://i.ibb.co/Mcz6VML/images.jpg" group-title="Noticia",RPP
-http://161.132.112.34:9000/play/a02a/index.m3u8
-#EXTINF:-1 tvg-id="Ribereña" tvg-name="Ribereña " tvg-logo="https://i.ibb.co/HD7J2j9h/descarga-2.png" group-title="Peru",Ribereña
-https://live-evg25.tv360.bitel.com.pe/bitel/ribere%C3%B1a/chunks.m3u8
-#EXTINF:-1 tvg-id="Señal colombia" tvg-name="Señal Colombia" tvg-logo="https://i.ibb.co/YFqrsFPW/descarga-6.jpg" group-title="Colombia",Senal Colombia
-http://206.62.161.243:8000/play/SENAL_COLOMBIA
-#EXTINF:-1 tvg-id="Sony" tvg-name="Sony" tvg-logo="https://i.ibb.co/Y0wxc2x/descarga-8.jpg" group-title="Pelicula",Sony
-http://161.132.112.34:9000/play/a040/index.m3u8
-#EXTINF:-1 tvg-id="Space" tvg-name="Space" tvg-logo="https://i.ibb.co/J5FX4sR/descarga-1.jpg" group-title="Pelicula",Space
-http://206.62.161.243:8000/play/SPACE
-#EXTINF:-1 tvg-id="Star Channel" tvg-name="Star Channel" tvg-logo="https://i.ibb.co/myDnLY8/descarga-5.png" group-title="Pelicula",Star Channel
-http://206.62.161.243:8000/play/STAR_CHANNEL
-#EXTINF:-1 tvg-id="Studio Universal" tvg-name="Studio Universal" tvg-logo="https://i.ibb.co/ZWwXgSZ/descarga-16.jpg" group-title="Pelicula",Studio Universal
-http://206.62.161.243:8000/play/STUDIO_UNIVERSAL
-#EXTINF:-1 tvg-id="TyC Sport" tvg-name="Ty C Sport" tvg-logo="https://i.ibb.co/cygC07h/images-1.jpg" group-title="Deporte",Ty C Sport
-http://181.64.186.65:8000/play/a03u/index.m3u8
-#EXTINF:-1 tvg-id="TNT" tvg-name="TNT" tvg-logo="https://i.ibb.co/Q7V72jB8/descarga-5.png" group-title="Pelicula",TNT
-http://206.62.161.243:8000/play/TNT
-#EXTINF:-1 tvg-id="TNT Serie" tvg-name="TNT Serie" tvg-logo="https://i.ibb.co/2FzpDJD/descarga-1.png" group-title="Pelicula",TNT Serie
-http://206.62.161.243:8000/play/TNT_SERIES
-#EXTINF:-1 tvg-id="TNT Novela" tvg-name="TNT Novela" tvg-logo="https://i.ibb.co/ZpsqVt1D/descarga-4.png" group-title="Novela",TNT Novela
-http://161.132.112.34:9000/play/a058/index.m3u8
-#EXTINF:-1 tvg-id="TC" tvg-name="TC" tvg-logo="https://i.ibb.co/dD9s8qQ/descarga-6.jpg" group-title="Ecuador",TC
-http://170.244.209.30:8000/play/a0io/index.m3u8
-#EXTINF:-1 tvg-id="TLC" tvg-name="TLC" tvg-logo="https://i.ibb.co/5ssxBFh/descarga-39.png" group-title="Entretenimiento",TLC
-http://200.121.48.5:8081/play/a0i8/index.m3u8
-#EXTINF:-1 tvg-id="Tv Ecuador" tvg-name="Tv Ecuador" tvg-logo="https://i.ibb.co/XjC3XmT/descarga-1.jpg" group-title="Ecuador",Tv Ecuador
-http://167.250.180.251:4001/play/a0iq/index.m3u8
-#EXTINF:-1 tvg-id="Teleamazona" tvg-name="Teleamazona" tvg-logo="https://i.ibb.co/CvFB8fY/descarga-1.png" group-title="Ecuador",Teleamazona
-http://206.62.161.192:8000/play/a0f7/index.m3u8
-#EXTINF:-1 tvg-id="Teleantiqua" tvg-name="Teleantiqua" tvg-logo="https://i.ibb.co/r241kMMB/descarga-6.png" group-title="Colombia",Teleantiqua
-http://206.62.161.192:8000/play/a0f7/index.m3u8
-#EXTINF:-1 tvg-id="Teleisla" tvg-name="Teleisla" tvg-logo="https://i.ibb.co/9mSLMc0N/descarga-8.png" group-title="Colombia",Teleisla
-http://186.148.181.154:8000/play/a052
-#EXTINF:-1 tvg-id="Telecaribe" tvg-name="Telecaribe" tvg-logo="https://i.ibb.co/0yMBgRBF/descarga-3.jpg" group-title="Colombia",Telecaribe
-http://186.148.181.154:8000/play/a05h
-#EXTINF:-1 tvg-id="Tv Peru" tvg-name="Tv Peru" tvg-logo="https://i.ibb.co/tYsNPzk/descarga-3.jpg" group-title="Peru",Tv Peru
-http://181.10.123.154:14000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-id="Tv Publica" tvg-name="Tv Publica" tvg-logo="https://i.ibb.co/j99r60Mb/descarga.png" group-title="Argentina",Tv Publica
-http://201.217.246.177:8000/play/a056/index.m3u8
-#EXTINF:-1 tvg-id="Telenovela" tvg-name="Telenovela" tvg-logo="https://i.ibb.co/4ZNMDZJn/descarga-3.jpg" group-title="Novela",Telenovela
-http://161.132.112.34:9000/play/a05g/index.m3u8
-#EXTINF:-1 tvg-id="Telesur" tvg-name="Telesur" tvg-logo="https://i.ibb.co/9pJ9WL4/descarga-2.jpg" group-title="Venezuela",Telesur
-http://161.132.112.34:9000/play/a05g/index.m3u8
-#EXTINF:-1 tvg-id="Trece" tvg-name="Trece" tvg-logo="https://i.ibb.co/S0zH3Sx/descarga-38.png" group-title="Chile",Trece
-http://200.121.48.5:8081/play/a0ja/index.m3u8
-#EXTINF:-1 tvg-id="Telefe" tvg-name="Telefe" tvg-logo="https://i.ibb.co/yBSRp5bK/descarga.jpg" group-title="Argentina",Telefe
-http://181.10.123.154:14000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-id="Trece" tvg-name="Trece" tvg-logo="https://i.ibb.co/99MGwSfC/descarga-5.jpg" group-title="Colombia",Trece
-http://190.90.22.42:5280/play/a06x
-#EXTINF:-1 tvg-id="TN" tvg-name="TN" tvg-logo="https://i.ibb.co/C6tqqK2/images-2.png" group-title="Argentina",TN
-http://181.10.123.154:14000/play/a058/index.m3u8
-#EXTINF:-1 tvg-id="Trece" tvg-name="Trece" tvg-logo="https://i.ibb.co/sqzTb8R/descarga-1.jpg" group-title="Argentina",Trece
-http://181.10.123.154:14000/play/a06c/index.m3u8
-#EXTINF:-1 tvg-id="UTV Ucayali" tvg-name="UTV Ucayali " tvg-logo="https://i.ibb.co/B2bg6t7c/images.png" group-title="Peru",UTV Ucayali
-https://live-evg25.tv360.bitel.com.pe/bitel/utv/chunks.m3u8
-#EXTINF:-1 tvg-id="Univision" tvg-name="Univision" tvg-logo="https://i.ibb.co/99MGwSfC/descarga-5.jpg" group-title="Entretenimiento",Univision
-http://206.62.161.243:8000/play/UNIVISION
-#EXTINF:-1 tvg-id="Universal" tvg-name="Universal" tvg-logo="https://i.ibb.co/FkMmqpwz/images-1.png" group-title="Pelicula",Universal
-http://206.62.161.243:8000/play/UNIVERSAL_CHANNEL
-#EXTINF:-1 tvg-id="Universal Comedy" tvg-name="Universal Comedy" tvg-logo="https://i.ibb.co/N2VHMSrH/descarga-9.png" group-title="Pelicula",Universal Comedy
-http://siriustv.lat:8000/play/a09x/index.m3u8
-#EXTINF:-1 tvg-id="Universal Reality" tvg-name="Universal Reality" tvg-logo="https://i.ibb.co/DDDBnw30/descarga-7.png" group-title="Pelicula",Universal Reality
-http://siriustv.lat:8000/play/a09v/index.m3u8
-#EXTINF:-1 tvg-id="Universal Crimen" tvg-name="Universal Crimen" tvg-logo="https://i.ibb.co/4ZFQDpLb/descarga-2.png" group-title="Pelicula",Universal Crimen
-http://siriustv.lat:8000/play/a09w/index.m3u8
-#EXTINF:-1 tvg-id="Universal Premiere" tvg-name="Universal Premiere" tvg-logo="https://i.ibb.co/5gzNKsyh/descarga-4.png" group-title="Pelicula",Universal Premiere
-http://siriustv.lat:8000/play/a09u/index.m3u8
-#EXTINF:-1 tvg-id="VIA" tvg-name="VIA" tvg-logo="https://i.ibb.co/jb60Rdk/images-2.jpg" group-title="Peru",VIA
+#EXTM3U8
+#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="Anime",EnerGeek Retro (América Latina)
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
+
+#EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="Anime",EnerGeek Retro (América Latina)[Opc.2]
+https://cl-2.backend.energeek.cl/bkp/egretro/mobile/index.m3u8?token=W3bEnerG33k2026
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="Anime",TALTAL TV
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION/TALTALTVANIMACION/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2047461178071265280/Cls7Do2F.jpg" group-title="Anime",TALTAL TV 2
+https://183.giatvcdn.com/giatv/giatv-TALTALTVANIMACION2/TALTALTVANIMACION2/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ytimg.com/vi/7K4cXR9YOqI/maxresdefault.jpg" group-title="Anime",TL+ (El Salvador)
+https://cdn.global.elektamedia.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://arc.cms.elektamedia.com/media/uploads/channel/96f47b4f-6559-4b01-b3cb-4e5ea5d3ae36/channel-icon/2026/03/23/1774305986670-qtfeqq-primired.png" group-title="Anime",Primired Anime (América Latina)
+https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash
+http://181.78.121.15:8000/play/a00h/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://neotch.com/wp-content/uploads/2019/11/animash-instagram-e1756949508579-720x720.png" group-title="Anime",Animash [Opc.2]
+http://38.210.105.10:8000/play/a07p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="Anime",Max Anime (América Latina)
+https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="Anime",Anime TV (América Latina)
+https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://televisao.tv/images/anime-tv.jpg" group-title="Anime",Anime TV (BR)
+http://190.108.93.156:1234/play/estr/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/209474.png?1794536202" group-title="Anime",Delmi
+https://183.giatvcdn.com/giatvplayout7/giatv-209474/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210634.png?1794536393" group-title="Anime",Delmi TV
+https://183.giatvcdn.com/giatvplayout7/giatv-210634/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pstream/210596.png?1794536467" group-title="Anime",Delmi Galicia
+https://183.giatvcdn.com/giatvplayout7/giatv-210596/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.lmS5ExjCXUs5uftZJyk1RgHaHa?r=0&pid=Api" group-title="Anime",Nica+
+https://cdn.kift.live/live/nica/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://janimotion.com/brand/janimotion-mark.svg" group-title="Anime",Janimotion (América Latina)
+https://janimotion.com/hls/janimotion/index.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Primera señal [No 24/7]
+http://146.19.49.197:81/live/loco.m3u8
+
+#EXTINF:-1 tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Segunda señal [No 24/7]
+https://183.giatvcdn.com/giatvplayout7/giatv-210075/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion - Sereno TV [No 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion/
+https://serenotv.com/canal-locomotion.m3u8
+
+#EXTINF:-1 tvg-id="Locomotion" tvg-logo="https://web.archive.org/web/20240509182044if_/https://pbs.twimg.com/profile_images/1744338643957780480/24Kv02RD_400x400.jpg" group-title="Anime",Canal Locomotion 90 - Sereno TV [No 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://serenotv.com/canal/canal-locomotion-90/
+https://serenotv.com/canal-locomotion-90.m3u8
+
+#EXTINF:-1 tvg-logo="http://animezonetv.net/aztv.png" group-title="Anime",AnimeZone TV [No 24/7](América Latina)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://animezonetv.net/
+http://animezonetv.net/hls/stream.m3u8
+
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.iPAbU62fa2F3Pyeg0bHG-wHaEK?r=0&pid=Api" group-title="Anime", Anime XTV [No 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=http://animezonetv.net/
+http://animezonetv.net:81/live_hls/animetest/index.m3u8
+
+#EXTINF:-1 tvg-name="Anime XTV" tvg-id="animextv" tvg-logo="https://tse3.mm.bing.net/th/id/OIP.iPAbU62fa2F3Pyeg0bHG-wHaEK?r=0&pid=Api" group-title="Anime", Anime XTV [Opc.2][No 24/7]
+http://146.19.49.197:81/live/animextv_hi/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://serenotv.com/wp-content/uploads/2025/05/anime-presente-150x150.jpg" group-title="Anime",Anime Presente
+https://183.giatvcdn.com/giatvplayout7/giatv-209624/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="-" group-title="Anime",TV Grupo Medios Mendoza Anime
+https://183.giatvcdn.com/giatvplayout7/giatv-211565/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-fan-2.png" group-title="Anime",EnerGeek Fan (América Latina)
+https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026
+
+#EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/164/246/png-transparent-im-hd-logo.png" group-title="Anime",Animotion
+http://181.78.21.171:8000/play/a099/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/210686.jpg?1788308619" group-title="Anime",Macross TV 
+https://183.giatvcdn.com/giatvplayout7/giatv-210686/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.textstudio.com/output/preset/preview/medium/0/6/0/4/406_4265b.png" group-title="Anime",Dragon Ball / Dragon Ball Z (América Latina)
+https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8Djdmdqn/Dragon-Ball-Super-TV.png" group-title="Anime",Dragon Ball Super (América Latina)
+https://183.giatvcdn.com/ssh101/ssh101/dbsuperlat/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.textstudio.com/output/preset/preview/medium/0/6/0/4/406_4265b.png" group-title="Anime",Dragon Ball Peliculas (América Latina)
+https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/8/The-Simpsons-Logo-PNG.png" group-title="Anime",Simpson Latino
+https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.arra.mx/cdn/shop/collections/banner--chespirito--brand-web.png" group-title="Anime",Chespirito TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211111/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/aAEs1Mp.png" group-title="Anime",El Chavo TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8Djdmdqn/Dragon-Ball-Super-TV.png" group-title="Anime",Naruto (Peliculas) (América Latina)
+https://183.giatvcdn.com/giatvplayout7/giatv-211970/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.pngkit.com/png/full/71-713310_yugioh-logo-yu-gi-oh-png.png" group-title="Anime",Yu-Gi-Oh! (Latino)[Twitch]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+https://www.twitch.tv/yugioh_espanol
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300029LP_20250326T013525SQUARE.png" group-title="Anime",Anime Visión (España)[Opc.1]
+https://jmp2.uk/stvp-ES300029LP
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png" group-title="Anime",Anime Visión Classics (España)[Opc.1]
+https://jmp2.uk/stvp-ES3000288I
+
+#EXTINF:-1 tvg-logo="https://www.pngkit.com/png/full/71-713310_yugioh-logo-yu-gi-oh-png.png" group-title="Anime",Yu-Gi-Oh! (España)
+https://amg01796-amg01796c18-rakuten-es-7491.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-yugiohees-rakutenes/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.pngarts.com/files/12/Beyblade-Logo-PNG-Image.png" group-title="Anime",Beyblade (España)
+https://amg01796-amg01796c8-rakuten-es-5333.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-beybladees-rakutenes/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.pngarts.com/files/12/Beyblade-Logo-PNG-Image.png" group-title="Anime",Shinchan (España)[Twitch]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+https://www.twitch.tv/shinchan_oficial
+
+#EXTINF:-1 tvg-logo="https://www.pngkit.com/png/full/71-713310_yugioh-logo-yu-gi-oh-png.png" group-title="Anime",Yu-Gi-Oh! (España)[Twitch]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+https://www.twitch.tv/yugioh_castellano
+
+
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",AVI
+http://167.250.133.214:8000/play/a053
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RQtPD7P/descarga-3.png" group-title="pelicula sd",AE Mundo
+http://45.70.168.162:12367/play/a00h/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/RQtPD7P/descarga-3.png" group-title="pelicula sd",AE Mundo
+http://192.141.98.91:8000/play/a1lr/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Z6wM2WFc/amc.png" group-title="pelicula sd",AMC
+http://192.141.98.91:8000/play/a1ls/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2jkNLzr/images-1.jpg" group-title="pelicula sd",AXN 
+http://45.70.168.162:12367/play/a00z/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/VqrVbSH/descarga-2.png" group-title="pelicula sd",Adult Swim
+http://45.224.150.120:8000/play/a0ug/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE HISPANO
+http://38.156.13.106:8888/play/a06f/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",1CINE HISPANO
+http://167.250.133.214:8000/play/a02a
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",2CINE HISPANO
+http://38.156.13.106:8888/play/a06f/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE LATINO
+http://38.156.13.106:8888/play/a07p/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE FAMILIAR
+http://167.250.133.214:8000/play/a029
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE FAMILIAR
+http://38.250.175.16:2220/play/a03w/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE PREMIUM
+http://38.156.13.106:8888/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE PREMIUM
+http://167.250.133.214:8000/play/a02b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Tc2H95H/images-1.jpg" group-title="pelicula sd",CINECANAL
+http://38.156.13.106:8888/play/a072/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Tc2H95H/images-1.jpg" group-title="pelicula sd",Cinecanal
+http://45.70.168.162:12367/play/a004/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fXCZ4jh/descarga-4.png" group-title="pelicula sd",Cinemax
+http://45.70.168.162:12367/play/a00x/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fXCZ4jh/descarga-4.png" group-title="pelicula sd",CINEMAX
+http://38.156.13.106:8888/play/a009/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fXCZ4jh/descarga-4.png" group-title="pelicula sd",Cinemax
+http://38.156.13.106:8888/play/a06y/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/y0KTnF6/descarga-2.png" group-title="pelicula sd",comedy central
+http://192.141.98.91:8000/play/a0x0/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rx37NNq/descarga-1.png" group-title="pelicula sd",DHE 
+http://38.156.13.106:8888/play/a063/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/rx37NNq/descarga-1.png" group-title="pelicula sd",1DHE 
+http://192.141.98.91:8000/play/a1pc/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Distrito Comedia
+http://45.224.150.120:8000/play/a0yx/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",districo comedia 2
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/T8QqcV8/descarga-51.png" group-title="pelicula sd",FX
+http://45.70.168.162:12367/play/a011/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/T8QqcV8/descarga-51.png" group-title="pelicula sd",1FX
+http://192.141.98.91:8000/play/a1t1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GQPtssZ/descarga-1.png" group-title="pelicula sd",HBO
+http://45.70.168.162:12367/play/a00w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GQPtssZ/descarga-1.png" group-title="pelicula sd",HBO
+http://192.141.98.91:8000/play/a1xu/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZXgfDT1/images-3.jpg" group-title="pelicula sd",HBO 2
+http://45.224.150.120:8000/play/a0ql/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZXgfDT1/images-3.jpg" group-title="pelicula sd",1HBO 2
+http://192.141.98.91:8000/play/a1zz/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HGLGnfY/images-4.jpg" group-title="pelicula sd",1HBO +
+http://192.141.98.91:8000/play/a1zz/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5xCQKdS/descarga-3.png" group-title="pelicula sd",HBO familia
+http://192.141.98.91:8000/play/a201/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HGLGnfY/images-4.jpg" group-title="pelicula sd",HBO mundi
+http://192.141.98.91:8000/play/a1tk/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3mZz5F9K/images.png" group-title="pelicula sd",HBO pop
+http://192.141.98.91:8000/play/a1p6/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sC0n4S9/descarga-5.png" group-title="pelicula sd",1HBO xtreme
+http://192.141.98.91:8000/play/a1xw/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Eurochannel
+http://45.186.254.75:8000/play/a0bl/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DDxpsqv/descarga-18.jpg." group-title="pelicula sd",Europa Europa
+http://45.186.254.75:8000/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/822yS6Z/descarga-19.png" group-title="pelicula sd",Golden 
+http://38.156.13.106:8888/play/a07c/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XL3BPS1/descarga-7.jpg" group-title="pelicula sd",Golden Edge
+http://38.156.13.106:8888/play/a01v/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",MULTI PREMIER
+http://38.156.13.106:8888/play/a07o/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Sony Movies
+http://38.156.13.106:8888/play/a031/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",SonyY
+http://45.70.168.162:12367/play/a028/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Lnh4WZz/descarga-1.jpg" group-title="pelicula sd",Space
+http://45.70.168.162:12367/play/a010/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",SPACE
+http://38.156.13.106:8888/play/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DMVBx6p/descarga-5.png" group-title="pelicula sd",STAR Channel
+http://45.70.168.162:12367/play/a006/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DMVBx6p/descarga-5.png" group-title="pelicula sd",1STAR Channel
+http://192.141.98.91:8000/play/a1t4/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT
+http://45.70.168.162:12367/play/a01z/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT
+http://38.156.13.106:8888/play/a00a/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TNT SERIES
+http://38.156.13.106:8888/play/a00e/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",TCM
+http://38.156.13.106:8888/play/a00k/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FMH 
+http://38.156.13.106:8888/play/a01g/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FMH SRT
+http://38.156.13.106:8888/play/a07j/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FMH MOVIES
+http://45.186.254.75:8000/play/a07j/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE ACCION
+http://147.75.122.125:8000/play/a03e/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE HITS
+http://147.75.122.125:8000/play/a039/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE SABER MAS
+http://147.75.122.125:8000/play/a038/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV BANDA
+http://147.75.122.125:8000/play/a03b/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV CLASICO
+http://147.75.122.125:8000/play/a03c/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV DRAMA
+http://147.75.122.125:8000/play/a03d/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV ESTELAR
+http://147.75.122.125:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV FAMILIAR
+http://147.75.122.125:8000/play/a036/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",FREE TV SUREÑO
+http://147.75.122.125:8000/play/a037/index.m3u8
+
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",MEMORIES FAR WEST
+http://147.75.122.125:8000/play/a033/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",MEMORIES FILM
+http://147.75.122.125:8000/play/a035/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula",MEMORIES SERIES
+http://147.75.122.125:8000/play/a034/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula",MEMORIES TOONS
+http://147.75.122.125:8000/play/a032/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula",PANICO SRTG
+http://147.75.122.125:8000/play/a02v/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",USA
+http://38.156.13.106:8888/play/a06x/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal
+http://45.70.168.162:12367/play/a005/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal1
+http://179.1.139.84:8000/play/a0du/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CHANNEL
+http://38.250.175.16:2220/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal cinema
+http://179.1.139.84:8000/play/a02o/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CINEMA
+http://38.250.175.16:2220/play/a01l/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CRIME
+http://38.250.175.16:2220/play/a03q/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal comedy
+http://179.1.139.84:8000/play/a02p/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal Comedy SD
+http://45.224.150.120:8000/play/a0wf/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal premier
+http://179.1.139.84:8000/play/a02n/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal Premiere SD
+http://45.224.150.120:8000/play/a0r8/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL PREMIER
+http://38.250.175.16:2220/play/a03l/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL REALITY
+http://38.250.175.16:2220/play/a03t/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner
+http://45.70.168.162:12367/play/a00c/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner Channel
+http://38.156.13.106:8888/play/a07a/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner
+http://45.190.187.183:8080/play/a1oe
+
+
+#EXTINF:-1 group-title="pelicula hd",AXN HD
+http://45.186.254.75:8000/play/a077/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",FX HD
+http://45.224.150.120:8000/play/a0sh/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",Golden Edge
+http://45.224.150.120:8000/play/a0ot/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",Golden HD
+http://45.224.150.120:8000/play/a0ok/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",HBO Family HD
+http://45.224.150.120:8000/play/a0r5/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",HBO HD
+http://45.224.150.120:8000/play/a0rz/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",HBO POP HD
+http://45.224.150.120:8000/play/a0ny/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",HBO Plus
+http://45.224.150.120:8000/play/a0qm/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",HBO Xtreme SD
+http://45.224.150.120:8000/play/a0qn/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",Space HD
+http://45.224.150.120:8000/play/a0sf/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",STAR CHANNEL HD
+http://45.224.150.120:8000/play/a0si/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",STAR ACTION HD
+http://45.190.187.183:8080/play/a16n
+#EXTINF:-1 group-title="pelicula hd",STAR CHANNEL
+http://45.190.187.183:8080/play/a17g
+#EXTINF:-1 group-title="pelicula hd",STAR CLASSICS HD
+http://45.190.187.183:8080/play/a18s
+#EXTINF:-1 group-title="pelicula hd",STAR FUN HD
+http://45.190.187.183:8080/play/a16o
+#EXTINF:-1 group-title="pelicula hd",Sony HD
+http://45.224.150.120:8000/play/a0sc/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",TNT HD
+http://45.224.150.120:8000/play/a0sa/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",TNT Series HD
+http://45.224.150.120:8000/play/a0ry/index.m3u8
+#EXTINF:-1 group-title="pelicula hd",UNIVERSAL CINEMA HD
+http://45.190.187.183:8080/play/a1dx
+#EXTINF:-1 group-title="pelicula hd",UNIVERSAL PREMIERE HD
+http://45.190.187.183:8080/play/a1ej
+#EXTINF:-1 group-title="pelicula hd",UNIVERSAL PREMIER
+http://45.190.187.183:8080/play/a1pv
+#EXTINF:-1 group-title="pelicula hd",Universal
+http://45.190.187.183:8080/play/a17l
+#EXTINF:-1 group-title="pelicula hd",WARNER HD
+http://45.190.187.183:8080/play/a1am
+#EXTINF:-1 group-title="pelicula hd",Warner Channel HD
+http://45.224.150.120:8000/play/a0sd/index.m3u8
+
+
+            CULTURA
+
+#EXTINF:-1 group-title="cultura",Animal Planet
+http://45.70.168.162:12367/play/a00b/index.m3u8
+#EXTINF:-1 group-title="cultura",CCTV-CGTN
+http://45.186.254.75:8000/play/a0d6/index.m3u8
+#EXTINF:-1 group-title="cultura",1CCTV-CGTN
+http://38.253.80.19:8000/play/a05b/index.m3u8
+#EXTINF:-1 group-title="cultura",DISCOVERY CHNNEL
+http://38.156.13.106:8888/play/a00m/index.m3u8
+#EXTINF:-1 group-title="cultura",Discovery Channel
+http://45.70.168.162:12367/play/a00a/index.m3u8
+#EXTINF:-1 group-title="cultura",DISCOVERY SCIENCE
+http://38.156.13.106:8888/play/a00u/index.m3u8
+#EXTINF:-1 group-title="cultura",DISCOVERY TURBO
+http://38.156.13.106:8888/play/a05n/index.m3u8
+#EXTINF:-1 group-title="cultura",Discovery Turbo
+http://45.70.168.162:12367/play/a016/index.m3u8
+#EXTINF:-1 group-title="cultura",Discovery Turbo
+http://45.190.187.183:8080/play/a17h
+#EXTINF:-1 group-title="cultura",Discovery Science
+http://45.224.150.120:8000/play/a0te/index.m3u8
+#EXTINF:-1 group-title="cultura",Discovery Science
+http://45.190.187.183:8080/play/a1fk
+#EXTINF:-1 group-title="cultura",OXIGENO
+http://190.108.91.206:9050/play/a09o/index.m3u8
+#EXTINF:-1 group-title="cultura",History Channel
+http://45.70.168.162:12367/play/a003/index.m3u8
+#EXTINF:-1 group-title="cultura",History 2
+http://38.156.13.106:8888/play/a01m/index.m3u8
+#EXTINF:-1 group-title="cultura",History 2
+http://45.224.150.120:8000/play/a0ol/index.m3u8
+#EXTINF:-1 group-title="cultura",Home and Health
+http://38.156.13.106:8888/play/a059/index.m3u8
+#EXTINF:-1 group-title="cultura",Home and Health
+http://45.70.168.162:12367/play/a01q/index.m3u8
+#EXTINF:-1 group-title="cultura",HOME & HEALT
+http://38.156.13.106:8888/play/a00p/index.m3u8
+#EXTINF:-1 group-title="cultura",HGTV
+http://38.156.13.106:8888/play/a00t/index.m3u8
+#EXTINF:-1 group-title="cultura",HOGAR TV
+http://38.156.13.106:8888/play/a061/index.m3u8
+#EXTINF:-1 group-title="cultura",ID
+http://45.70.168.162:12367/play/a00k/index.m3u8
+#EXTINF:-1 group-title="cultura",ID
+http://45.190.187.183:8080/play/a17i
+#EXTINF:-1 group-title="cultura",Love Nature
+http://45.70.168.162:12367/play/a02c/index.m3u8
+#EXTINF:-1 group-title="cultura",Nat Geo
+http://38.156.13.106:8888/play/a026/index.m3u8
+#EXTINF:-1 group-title="cultura",National Geographic
+http://45.70.168.162:12367/play/a002/index.m3u8
+
+
+
+            DIVERSION
+
+#EXTINF:-1 tvg-logo="-" group-title="diversion",Antena 3
+http://45.224.150.120:8000/play/a0wi/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="diversion",Antena 3
+http://45.224.150.120:8000/play/a0wi/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",E! Entertainment TV
+http://45.224.150.120:8000/play/a0tg/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-" tvg-logo="-"  group-title="diversion",E Entertainment
+http://45.70.168.162:12367/play/a00d/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",Lifetime
+http://38.156.13.106:8888/play/a03f/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",Telemundo
+http://45.70.168.162:12367/play/a01k/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",Telemundo
+http://38.156.13.106:8888/play/a03a/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",Tele-mundo
+http://45.186.254.75:8000/play/a0h2/index.m3u8
+#EXTINF:-1 tvg-logo="-" tvg-logo="-"  group-title="diversion",trace
+http://38.59.135.250:8001/play/a0ky/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",El Gourmet
+http://45.190.187.183:8080/play/a1e5
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",El Gourmet
+http://45.70.168.162:12367/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",TLC
+http://38.156.13.106:8888/play/a00r/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",PLOUS TV
+http://38.156.13.106:8888/play/a070/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",outdoor
+http://38.59.135.250:8001/play/a0kt/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",TRACE
+http://38.59.135.250:8001/play/a0ky/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="diversion",unicable
+http://45.171.64.30:2000/play/a08f/index.m3u8
+           DEPORTE
+
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",AZTECA DEPORTES
+http://38.156.13.106:8888/play/a06n/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Claro Sports
+http://45.70.168.162:12367/play/a029/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",DIRECTV SPORTS
+http://45.186.254.75:8000/play/a0en/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",DIRECTV SPORT
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",00 - DirecTV Sports 
+http://38.56.111.14:8000/play/a041/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",DIRECTV 
+http://177.53.153.21:8000/play/a0ex/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",00 DirecTV SPORTS 2
+http://190.108.91.64:8000/play/a0jf/index.m3u8
+
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 
+http://190.109.31.220:8000/play/idespn/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN
+http://45.70.168.162:12367/play/a00g/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 2
+http://45.70.168.162:12367/play/a00f/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN-2
+http://190.109.31.220:8000/play/idespn2/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 3
+http://45.70.168.162:12367/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN-3
+http://190.109.31.220:8000/play/idespn3/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN-5
+http://190.109.31.220:8000/play/idespn5/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 5
+http://45.70.168.162:12367/play/a00m/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 5
+http://45.70.168.162:12367/play/a00e/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 6
+http://45.70.168.162:12367/play/a00j/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",ESPN 7
+http://45.70.168.162:12367/play/a00i/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",E SPORTS MAX
+http://38.156.13.106:8888/play/a05k/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",FOX SPORT
+http://167.249.29.111:8000/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",1FOX SPORT
+http://167.249.29.109:8000/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",FOX SPORTS 1
+http://167.250.133.214:8000/play/a067
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",FOX SPORTS 2
+http://167.250.133.214:8000/play/a068
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",FAST AND FUN BOX
+http://38.59.135.250:8001/play/a0ks/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",FIGTH BOX
+http://38.59.135.250:8001/play/a0kr/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",golf
+http://38.59.135.250:8001/play/a0kz/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Movistar Deportes
+http://45.224.150.120:8000/play/a0wm/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Movistar Deportes
+http://45.186.254.75:8000/play/a0es/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",NBA
+http://38.65.175.86:8000/play/a0kj/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",NBA
+http://38.59.135.250:8001/play/a0kj/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",NBA SD
+http://190.109.31.220:8000/play/a0xw/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Nfl
+http://38.59.135.250:8001/play/a0kk/index.m3u8
+#EXTINF:-1tvg-logo="-"  group-title="deporte sd",L1 MAX
+http://45.186.254.75:8000/play/a0ec/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",TyC Sports
+http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Tigo Sports HD
+http://45.190.187.183:8080/play/a1e4
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",TDN
+http://45.171.64.30:2000/play/a08j/index.m3u8
+#EXTINF:-1 tvg-logo="-"  tvg-logo="-"  group-title="deporte sd",SKY
+http://45.171.64.30:2000/play/a08m/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",Win
+http://45.70.168.162:12367/play/a013/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="deporte sd",WIIN SPORT
+http://38.156.13.106:8888/play/a004/index.m3u8
+            DEPORTE HD
+
+#EXTINF:-1 tvg-logo="-"  group-title="deporte HD",ESPN 1 HD
+http://190.109.31.220:8000/play/a0yf/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 2 HD
+http://190.109.31.220:8000/play/a0y6/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 3 HD
+http://190.109.31.220:8000/play/a12b/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 3 HD
+http://190.109.31.220:8000/play/a12u/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 4 HD
+http://190.109.31.220:8000/play/a0z1/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 5 HD
+http://190.109.31.220:8000/play/a12n/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 6 HD
+http://190.109.31.220:8000/play/a12f/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN 7 HD
+http://190.109.31.220:8000/play/a0yt/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",ESPN Premium HD
+http://190.109.31.220:8000/play/a0yi/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="deporte HD",TNT Sports Premiun HD
+http://190.109.31.220:8000/play/a0y5/index.m3u8
+     
+            DIBUJO
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Baby TV
+http://45.224.150.120:8000/play/a0w0/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Baby First
+http://45.70.168.162:12367/play/a01i/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Cartoonito
+http://45.224.150.120:8000/play/a0xb/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Cartoonito
+http://38.156.13.106:8888/play/a035/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Cartoon Network
+http://45.70.168.162:12367/play/a007/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",CANAL INFANTIL
+http://38.156.13.106:8888/play/a06h/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Discovery Kids
+http://45.224.150.120:8000/play/a0xu/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",DISCOVERY KIDS
+http://38.156.13.106:8888/play/a00n/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Disney Channel
+http://45.70.168.162:12367/play/a009/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Disney
+http://45.190.187.183:8080/play/a19h
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Disney JR
+http://45.190.187.183:8080/play/a1kr
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Disney Junior
+http://45.224.150.120:8000/play/a0py/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",ETC
+http://181.78.42.163:8060/play/a02l/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Nick Jr 
+http://38.156.13.106:8888/play/a036/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Nick Jr
+http://45.70.168.162:12367/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Nickelodeon
+http://45.70.168.162:12367/play/a001/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Nickelodeon
+http://45.190.187.183:8080/play/a19g
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Plim Plim TV
+http://45.70.168.162:12367/play/a02a/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",PLIM PLIM
+http://38.156.13.106:8888/play/a07r/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",TOONCAST
+http://38.156.13.106:8888/play/a00l/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Tooncast
+http://45.186.254.75:8000/play/a0h3/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="dibujo",Teen Nick
+http://45.186.254.75:8000/play/a038/index.m3u8
+
+            MUSICA 
+
+#EXTINF:-1 tvg-logo="-"  group-title="musica",TELEHIT
+http://38.156.13.106:8888/play/a05s/index.m3u8
+#EXTINF:-1 group-title="musica",RUMBA TV
+http://38.156.13.106:8888/play/a060/index.m3u8
+#EXTINF:-1 group-title="musica",RANCHENATO
+http://38.156.13.106:8888/play/a003/index.m3u8
+#EXTINF:-1 group-title="musica",MEMORIAS
+http://38.156.13.106:8888/play/a03o/index.m3u8
+#EXTINF:-1 group-title="musica",MEMORIAS PAQUETE
+http://38.156.13.106:8888/play/a05v/index.m3u8
+#EXTINF:-1 group-title="musica",MI MUSICA HD REGGAETON
+http://38.156.13.106:8888/play/a06g/index.m3u8
+#EXTINF:-1 group-title="musica",MI MUSICA POPULAR
+http://38.156.13.106:8888/play/a06i/index.m3u8
+#EXTINF:-1 group-title="musica",MI MUSICA ROMANTICA
+http://38.156.13.106:8888/play/a002/index.m3u8
+#EXTINF:-1 group-title="musica",MI MUSICA SALSA
+http://38.156.13.106:8888/play/a06j/index.m3u8
+#EXTINF:-1 group-title="musica",MTV
+http://38.156.13.106:8888/play/a05x/index.m3u8
+#EXTINF:-1 group-title="musica",MTV
+http://45.70.168.162:12367/play/a01p/index.m3u8
+#EXTINF:-1 group-title="musica",HTV
+http://45.190.187.183:8080/play/a1fg
+#EXTINF:-1 group-title="musica",HTV
+http://45.224.150.120:8000/play/a0oq/index.m3u8
+#EXTINF:-1 group-title="musica",Zona Latina
+http://45.186.254.75:8000/play/a0cr/index.m3u8
+            NOTICIA
+
+#EXTINF:-1 tvg-logo="-"  group-title="noticia",BBC News
+http://45.186.254.75:8000/play/a0bi/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",CNN Espanol
+http://45.224.150.120:8000/play/a0qi/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",CNN Espanol
+http://45.224.150.120:8000/play/a0qi/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",DW Espaæol
+http://38.156.13.106:8888/play/a06b/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",NTN24
+http://38.156.13.106:8888/play/a01s/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",Telesur
+http://45.186.254.75:8000/play/a0ey/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",TVE
+http://45.186.254.75:8000/play/a0fd/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",RAI
+http://45.186.254.75:8000/play/a047/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="noticia",France 24
+http://38.156.13.106:8888/play/a058/index.m3u8
+            NOVELA
+
+#EXTINF:-1 tvg-logo="-"  group-title="novela",RCN Novelas
+http://38.156.13.106:8888/play/a057/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="novela",TELENOVELAS
+http://45.186.254.75:8000/play/a08m/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="novela",TNT Novelas
+http://45.70.168.162:12367/play/a00l/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="novela",TNT NOVELAS
+http://38.156.13.106:8888/play/a00g/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="novela",TNT Novelas
+http://38.156.13.106:8888/play/a04j/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="novela",Kanal D Drama
+http://45.70.168.162:12367/play/a02b/index.m3u8
+
+            ARGENTINA
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jt7dOQm.png"  group-title="argentina",america
+http://45.170.130.224:8000/play/a02o/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Jt7dOQm.png" group-title="argentina",América
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yFqF4C9n/images.jpg"  group-title="argentina",argentisima
+http://38.95.86.24:61400/play/a07o/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/yFqF4C9n/images.jpg" group-title="argentina",ARGENTINISIMA
+http://200.219.40.1:8000/play/a0fr/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OdhF7ym.png" group-title="argentina",A24 Ⓨ
+
+
+EXTINF:-1 tvg-logo="https://i.imgur.com/5pAaVih.png"  group-title="argentina",canal 26 TV
+http://200.219.40.1:8000/play/a0g5/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5pAaVih.png" group-title="argentina",Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E3pamA5.png"  group-title="argentina",C5N
+http://200.219.40.1:8000/play/a01p/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/E3pamA5.png" group-title="argentina",C5N Ⓨ
+https://www.youtube.com/c/c5n/live
+#EXTINF:-1 group-title="argentina",c5n
+http://45.170.130.224:8000/play/a033/index.m3u8
+#EXTINF:-1 group-title="argentina",CN23
+http://200.219.40.1:8000/play/a0fh/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/k2Ku8Ib.png"  group-title="argentina",CRONICA HD
+http://200.219.40.1:8000/play/a0fp/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/k2Ku8Ib.png" group-title="argentina",Crónica TV Ⓨ
+
+#EXTINF:-1 group-title="argentina",Canal a
+http://200.219.40.1:8000/play/a09j/index.m3u8
+#EXTINF:-1 group-title="argentina",canal a
+http://38.59.135.250:8001/play/a0bu/index.m3u8
+#EXTINF:-1 group-title="argentina",Canal de la Ciudad
+http://200.219.40.1:8000/play/a06e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RPLyrIC.png" group-title="argentina",Cine.AR
+http://200.219.40.1:8000/play/a024/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RPLyrIC.png" group-title="argentina",Cine.AR
+https://5fb24b460df87.streamlock.net/live-cont.ar/cinear/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrZfMXn.png"  group-title="argentina",Telefe
+http://38.156.13.106:8888/play/a03v/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wrZfMXn.png" group-title="argentina",1Telefe
+http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gfX0hdB.png" group-title="argentina",Telemax
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/iyYLNRt.png" group-title="argentina",DeporTV
+https://5fb24b460df87.streamlock.net/live-cont.ar/deportv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://yt3.ggpht.com/a-/AAuE7mAuXDwiY8UPwtAHrGXTXkAxBjdRqws2MJIN2A=s900-mo-c-c0xffffffff-rj-k-no" group-title="argentina",El Destape Ⓨ
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/IyP2UIx.png" group-title="argentina",Encuentro Ⓨ Ⓖ
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EtcVSm4.png" group-title="argentina",El Nueve
+http://45.226.28.9:8085/Live/18e292ea93b66c65c76707f07c489d61/local-canal9.playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/TN_todo_noticias_logo.svg/250px-TN_todo_noticias_logo.svg.png" group-title="argentina",TN Todo Noticias Ⓨ
+https://www.youtube.com/c/todonoticias/live
+#EXTINF:-1 tvg-logo="https://i.imgur.com/4hYYpiu.png" group-title="argentina",Tv Pública Ⓨ
+https://www.youtube.com/user/TVPublicaArgentina/live
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZK7AQFg.png"  group-title="argentina",Telefe1
+http://45.170.130.224:8000/play/a03n/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZK7AQFg.png" group-title="argentina",El Trece
+http://45.224.150.120:8000/play/a0xj/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZK7AQFg.png"  group-title="argentina",1El Trece
+http://38.253.80.19:8000/play/a066/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZK7AQFg.png" group-title="argentina",El Trece @
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 group-title="argentina",Galicia TV
+http://200.219.40.1:8000/play/a02q/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vJYzGt1.png" group-title="argentina",La Nacion TV
+http://200.219.40.1:8000/play/a01s/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/vJYzGt1.png" group-title="argentina",LN+ Ⓨ
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4zaCuM.png"  group-title="argentina",Pakapaka
+http://200.219.40.1:8000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Q4zaCuM.png" group-title="argentina",Pakapaka Ⓨ Ⓖ
+
+#EXTINF:-1 group-title="argentina",Metro
+http://200.219.40.1:8000/play/a02g/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EWmshtx.png" group-title="argentina",Net TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="-" group-title="argentina",Volver
+http://200.219.40.1:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="argentina",ciudad magazine
+http://200.219.40.1:8000/play/a02h/index.m3u8
+
+            BOLIVIA
+
+#EXTINF:-1 tvg-logo="-" group-title="bolivia",bolivia tv
+http://38.44.239.254:8000/play/a0db
+#EXTINF:-1 tvg-logo="-" group-title="bolivia",BOLIVIA TV
+http://167.250.133.214:8000/play/a026
+
+            COLOMBIA
+
+#EXTINF:-1 tvg-logo="-" group-title="colombia",Caracol
+http://45.70.168.162:12367/play/a02e/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Caracol
+http://45.224.150.120:8000/play/a0qx/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Caracol
+http://38.156.13.106:8888/play/a012/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Caracol
+http://45.70.168.162:12367/play/a00o/index.m3u8
+#EXTINF:-1 group-title="colombia",Capital
+http://38.156.13.106:8888/play/a01e/index.m3u8
+#EXTINF:-1 group-title="colombia",City TV
+http://38.156.13.106:8888/play/a01d/index.m3u8
+#EXTINF:-1 group-title="colombia",City TV
+http://45.70.168.162:12367/play/a00u/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Institucional
+http://38.156.13.106:8888/play/a016/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Institucional
+http://45.70.168.162:12367/play/a00q/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal RCN
+http://38.156.13.106:8888/play/a013/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal RCN
+http://45.224.150.120:8000/play/a0qy/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal RCN
+http://45.70.168.162:12367/play/a00p/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Uno
+http://45.70.168.162:12367/play/a00n/index.m3u8
+#EXTINF:-1 group-title="colombia",Canal Uno 
+http://38.156.13.106:8888/play/a011/index.m3u8
+#EXTINF:-1 group-title="colombia",Capital
+http://45.70.168.162:12367/play/a00v/index.m3u8
+#EXTINF:-1 group-title="colombia",Senal Colombia
+http://45.70.168.162:12367/play/a00s/index.m3u8
+#EXTINF:-1 group-title="colombia",DISPRO TV
+http://45.224.150.120:8000/play/a0wz/index.m3u8
+#EXTINF:-1 group-title="colombia",Senal Colombia
+http://38.156.13.106:8888/play/a018/index.m3u8
+#EXTINF:-1 group-title="colombia",Telepacifico
+http://38.156.13.106:8888/play/a03u/index.m3u8
+#EXTINF:-1 group-title="colombia",Telepacifico
+http://45.70.168.162:12367/play/a014/index.m3u8
+#EXTINF:-1 group-title="colombia",Trece
+http://45.70.168.162:12367/play/a019/index.m3u8
+#EXTINF:-1 group-title="colombia",Trece
+http://38.156.13.106:8888/play/a03z/index.m3u8
+#EXTINF:-1 group-title="colombia",TRO
+http://45.70.168.162:12367/play/a01n/index.m3u8
+#EXTINF:-1 group-title="colombia",TRO
+http://38.156.13.106:8888/play/a01b/index.m3u8
+#EXTINF:-1 group-title="colombia",Teleamazonas
+http://38.156.13.106:8888/play/a02o/index.m3u8
+#EXTINF:-1 group-title="colombia",Teleantioquia
+http://45.70.168.162:12367/play/a012/index.m3u8
+#EXTINF:-1 group-title="colombia",Teleantioquia
+http://38.156.13.106:8888/play/a03s/index.m3u8
+#EXTINF:-1 group-title="colombia",Telecafe E-Analogo
+http://38.156.13.106:8888/play/a03y/index.m3u8
+#EXTINF:-1 group-title="colombia",Telecaribe
+http://45.70.168.162:12367/play/a018/index.m3u8
+#EXTINF:-1 group-title="colombia",Telecaribe
+http://38.156.13.106:8888/play/a03x/index.m3u8
+#EXTINF:-1 group-title="colombia",Teleislas
+http://38.156.13.106:8888/play/a01c/index.m3u8
+#EXTINF:-1 group-title="colombia",TELENOSTALGIA
+http://38.156.13.106:8888/play/a05z/index.m3u8
+#EXTINF:-1 group-title="colombia",TELEAMIGA
+http://38.156.13.106:8888/play/a066/index.m3u8
+#EXTINF:-1 group-title="colombia",Zoom
+http://38.156.13.106:8888/play/a01a/index.m3u8
+#EXTINF:-1 group-title="colombia",Zoom
+http://45.70.168.162:12367/play/a01m/index.m3u8
+
+            CHILE
+
+
+#EXTINF:-1 tvg-logo="-" group-title="chile",24 HORAS
+http://38.156.13.106:8888/play/a05i/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="chile",CHV HD
+http://38.156.13.106:8888/play/a04p/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="chile",CHV Noticias
+http://38.253.80.19:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="chile",CANAL 13
+http://45.224.150.120:8000/play/a0xr/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="chile",MEGA HD
+http://38.156.13.106:8888/play/a04u/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="chile",REC TV
+http://38.253.80.19:8000/play/a06i/index.m3u8
+
+             COSTA RICA
+
+#EXTINF:-1 tvg-logo="-" group-title="costa rica",Canal 7 HD CR
+http://45.190.187.183:8080/play/a1f5
+#EXTINF:-1 group-titlexq="costa rica",extra tv 
+http://38.95.86.24:61400/play/a062/index.m3u8
+#EXTINF:-1 group-title="costa rica",FUTV HD CR
+http://45.190.187.183:8080/play/a1dv
+#EXTINF:-1 group-title="costa rica",repretel 11
+http://38.95.86.24:61400/play/a02n/index.m3u8
+#EXTINF:-1 group-title="costa rica",repretel 4
+http://38.95.86.24:61400/play/a03l/index.m3u8
+#EXTINF:-1 group-title="costa rica",repretel 6
+http://38.95.86.24:61400/play/a02m/index.m3u8
+#EXTINF:-1 group-title="costa rica",futv
+http://45.167.1.138:8000/play/a03w
+
+http://38.95.86.24:61400/play/a02p/index.m3u8
+
+
+            ECUADOR
+
+#EXTINF:-1 tvg-logo="-" group-title="ecuador",Ecuador TV
+http://45.224.150.120:8000/play/a0xs/index.m3u8
+#EXTINF:-1 group-title="ecuador",Ecuador TV
+http://38.156.13.106:8888/play/a02p/index.m3u8
+#EXTINF:-1 group-title="ecuador",Ecuavisa
+http://45.224.150.120:8000/play/a0yn/index.m3u8
+#EXTINF:-1 group-title="ecuador",Gamavisiðn
+http://38.156.13.106:8888/play/a02q/index.m3u8
+#EXTINF:-1 group-title="ecuador",TC Televisiðn
+http://38.156.13.106:8888/play/a02r/index.m3u8
+#EXTINF:-1 group-title="ecuador",TC
+http://45.224.150.120:8000/play/a0ya/index.m3u8
+
+
+           GUATEMALA
+
+#EXTINF:-1 tvg-logo="-" group-title="guatemala",Canal 11 - GUA
+http://45.190.187.183:8080/play/a1aw
+#EXTINF:-1 group-title="guatemala",Canal 11 - GUA1
+http://38.95.86.24:61400/play/a02b/index.m3u8
+#EXTINF:-1 group-title="guatemala",Canal 13
+http://38.95.86.24:61400/play/a02a/index.m3u8
+#EXTINF:-1 group-title="guatemala",Canal 3 - GUA
+http://45.190.187.183:8080/play/a1ai
+#EXTINF:-1 group-title="guatemala",Canal 7
+http://38.95.86.24:61400/play/a03d/index.m3u8
+
+
+
+           HONDURA
+
+
+#EXTINF:-1 tvg-logo="-" group-title="hondura",Canal 3 Telesistemas HND
+http://45.190.187.183:8080/play/a1oi
+#EXTINF:-1 group-title="hondura",Canal 5 - HON
+http://45.190.187.183:8080/play/a1p5
+#EXTINF:-1 group-title="hondura",Canal 11 - HON
+http://45.190.187.183:8080/play/a1ok
+#EXTINF:-1 group-title="hondura",Canal 11 - HON1
+http://38.95.86.24:61400/play/a00u/index.m3u8
+#EXTINF:-1 group-title="hondura",HCH
+http://45.190.187.183:8080/play/a1on
+#EXTINF:-1 group-title="hondura",Telecadena - HND
+http://45.190.187.183:8080/play/a1om
+
+
+            PARAGUAY
+
+#EXTINF:-1 tvg-logo="-" group-title="paraguay",paraguay tv
+http://45.170.130.224:8000/play/a02r/index.m3u8
+#EXTINF:-1 group-title="paraguay",paravision
+http://45.170.130.224:8000/play/a032/index.m3u8
+#EXTINF:-1 group-title="paraguay",surtv
+http://45.170.130.224:8000/play/a036/index.m3u8
+#EXTINF:-1 group-title="paraguay",snc
+http://45.170.130.224:8000/play/a04i/index.m3u8
+#EXTINF:-1 group-title="paraguay",telefuturo
+http://45.170.130.224:8000/play/a014/index.m3u8
+
+            PERU
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nfWKpy5/images.png" group-title="peru",America TV
+http://38.156.13.106:8888/play/a05a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nfWKpy5/images.png" group-title="peru",1America TV
+http://192.141.98.91:8000/play/a1y3/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sgXYqbC/descarga-24.jpg" group-title="peru",ATV
+http://190.238.171.177:8000/play/a00d/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sgXYqbC/descarga-24.jpg" group-title="peru",ATV1
+http://192.141.98.91:8000/play/a1y5/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="peru",ATV SUR
+http://45.186.254.75:8000/play/a0ab/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="peru",1ATV SUR
+http://190.238.171.177:8000/play/a00d/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m5p91BgK/images-1.jpg" group-title="peru",ATV +
+http://38.253.80.19:8000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/m5p91BgK/images-1.jpg" group-title="peru",ATV +
+http://38.253.80.19:8000/play/a01u/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vP5g9V3/descarga-1.jpg" group-title="peru",la tele
+http://190.238.171.177:8000/play/a003/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vP5g9V3/descarga-1.jpg" group-title="peru",1la tele
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qRbJjpp/descarga-60.png" group-title="peru",latina
+http://190.238.171.177:8000/play/a001/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qRbJjpp/descarga-60.png" group-title="peru",1latina
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/krGjRPt/images.jpg" group-title="peru",Exitosa TV
+http://45.186.254.75:8000/play/a0ew/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/krGjRPt/images.jpg" group-title="peru",1Exitosa TV
+http://45.224.150.120:8000/play/a0z2/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="peru",OVACION TV
+http://45.186.254.75:8000/play/a089/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CJDfzgD/images.jpg" group-title="peru",Panamericana TV
+http://38.156.13.106:8888/play/a05b/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/CJDfzgD/images.jpg" group-title="peru",1Panamericana
+http://192.141.98.91:8000/play/a1tb/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k2dH6pmW/pls.jpg" group-title="peru",Plus TV Life
+http://45.186.254.75:8000/play/a0et/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b7Gj95d/descarga-2.jpg" group-title="peru",red global
+http://192.141.98.91:8000/play/a1te/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/b7Gj95d/descarga-2.jpg" group-title="peru",red global
+http://190.238.171.177:8000/play/a002/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="-" group-title="peru",RPP
+http://45.186.254.75:8000/play/a09z/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Yc5ZkpG/images.jpg" group-title="peru",1RPP
+http://38.253.80.19:8000/play/a064/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j3MxZzB/descarga-3.jpg" group-title="peru",TV Perœ
+http://45.186.254.75:8000/play/a0eu/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j3MxZzB/descarga-3.jpg" group-title="peru",1TV Perœ
+http://38.253.80.19:8000/play/a01b/index.m3u8
+#EXTINF:-1 tvg-logo="-" group-title="peru",CANAL N
+http://45.186.254.75:8000/play/a09i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LpyYQQr/images.jpg" group-title="peru",Willax
+http://45.186.254.75:8000/play/a0ex/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/LpyYQQr/images.jpg" group-title="peru",1Willax
+http://192.141.98.91:8000/play/a1y1/index.m3u8
+
+          peru regional
+
+
+#EXTM3U#EXTINF:-1 group-title="peru regional" tvg-id="tv 96 huacho",36 TV Huacho (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ABTelevision.pe@SD",ABTelevision (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="altura tv",altura tv (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/albriciastv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AlturaTV.pe@SD",Altura TV (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AlturaTV.pe@SD",Altura TV (720p)
+https://play.agenciastreaming.com:8081/tvalturalimalive/video.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="AmazonicaTV.pe@SD",Amazonica TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AmazonicaTV.pe@SD",Amazonica TV
+https://videoserver.tmcreativos.com:19360/amazonicatv/amazonicatv.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="AndesTelevision.pe@SD",Andes Television (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AndesTelevision.pe@SD",Andes Television
+https://stmv2.srvif.com/tvsicuani/tvsicuani/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AndinaRTV.pe@SD",Andina RTV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AntaresTelevision.pe@SD",Antares Television
+https://5949aa132c8fb.streamlock.net:1963/iptvantares/liveantarestv/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="Antena1.pe@SD",Antena 1 (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/aunoSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AntenaSUR.pe@SD",Antena SUR (720p)
+https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AntenaSUR.pe@SD",Antena SUR (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/antenasurtv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ArpegioTV.pe@SD",Arpegio TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/arpegioSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ArpegioTV.pe@SD",Arpegio TV (720p)
+https://vdo.oyotunserver.com/arpegio/video.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AsiriTV.pe@SD",AsiriTV (720p) [Not 24/7]
+https://video2.lhdserver.es/asiritv/live.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="AtlantisRadioTV.pe@SD",Atlantis Radio TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/atlantisSRT/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="AutenticaTelevision.pe@SD",Auténtica Televisión (720p) [Not 24/7]
+https://live.obslivestream.com/autenticatvmux/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="BellaAbanquinaTV.pe@SD",Bella Abanquina TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="BNBDigital.pe@SD",BNB Digital (720p)               pucallà
+https://live-evg8.tv360.bitel.com.pe/bitel/bnbSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="UcayalinadeTelevision.pe@SD",Ucayalina de Television (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="canal yaTV.pe@SD",ya TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitv/chunks.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CharapaTV.pe@SD",Charapa TV (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RVP TV" ,RTV pucallpa
+https://eu1.servers10.com:8081/8030/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="pucallpa p" ,p tv
+https://live-evg13.tv360.bitel.com.pe/bitel/pucallpatv/chunks.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="CadenaTV.pe@HD",Cadena TV (720p) [Not 24/7]
+https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CadenaTV.pe@SD",Cadena TV SD
+https://live-evg10.tv360.bitel.com.pe/bitel/cadenatv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CajamarcaTV.pe@SD",Cajamarca TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/cajamarcatvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Canal8Catacaos.pe@SD",Canal 8 Catacaos (720p) [Not 24/7]
+https://live.obslivestream.com/canal8/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Canal21Huancayo.pe@SD",Canal 21 Huancayo (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/tvwanka/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Canal21Huancayo.pe@HD",Canal 21 Huancayo (720p)
+https://play.agenciastreaming.com:8081/tvwanka/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Canal25Ayacucho.pe@SD",Canal 25 Ayacucho (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CanalIPe.pe@SD",Canal IPe (720p)
+http://187.102.210.46/IPE/index.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="CANALMTelevision.pe@SD",CANAL M Television (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/anqaratv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CanalMasTV.pe@SD",Canal Mas TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="CasmaTV.pe@SD",Casma TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="Conecta2TV.pe@SD",Conecta2TV (720p) [Not 24/7]
+https://live.obslivestream.com/conecta2/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CongresoTV.pe@SD",Congreso TV (720p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalelcongreso.stream/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ControversiaTV.pe@SD",Controversia TV (720p) [Not 24/7]
+https://live.obslivestream.com/controversiatv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CRTelevision.pe@SD",CR Televisión Moyobamba (720p) [Not 24/7]
+https://live.obslivestream.com/crtvmux/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Cultura24.pe@SD",Cultura 24
+https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="CVNTV.pe@SD",CVN TV
+https://7.innovatestream.pe:19360/cvntumbes/cvntumbes.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="DacTV.pe@SD",Dac TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="DeltaTV.pe@SD",DeltaTV
+https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="DiasporaTV.pe@SD",Diaspora TV
+https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="DobleCTelevision.pe@SD",Doble C Television (720p)
+https://live20.bozztv.com/giatv/giatv-doblec1/doblec1/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="DTV.pe@SD",DTV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ECOTelevision.pe@SD",ECO Television (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/ecotv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ECOTelevision.pe@SD",ECO Television
+https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="EstelarTV.pe@SD",Estelar TV (1080p)
+https://srt.tvdatta.com/tvestelar/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="EvolucionTV.pe@SD",Evolucion TV (576p)
+https://edgectc.com/CTC_SAN_RAFAEL/index.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="FillkaTV.pe@SD",Fillka TV (1080p)
+https://amixtv.com/fillkatvhd/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="FolkloreTV.pe@SD",Folklore TV (720p)
+https://play.folkloretv.pe/StreamSD/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ForoTV.pe@SD",Foro TV
+https://mc.servidor.stream:19360/8274/8274.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="FrecuenciaAmazonica.pe@SD",Frecuencia Amazonica
+https://vivatv.juanjuiserver.com:3349/live/frecuenciaamazonicalive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="FuegoTV.pe@SD",FuegoTV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/fuegotv.stream/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="GalacticaTV.pe@SD",Galactica TV
+https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="GeniosTV.pe@SD",Genios TV (1080p)
+https://sc3.wasidata.com/Genios2_1902/video.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="HuachoPeruTV.pe@SD",Huacho Peru TV
+https://tv.huachotv.com/stream.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ImpactoTelevision.pe@SD",Impacto Televisión (360p) [Not 24/7]
+https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ImperialTelevision.pe@SD",Imperial Television (1080p)
+https://sc1.wasidata.com/Imperial/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ImperialTelevision.pe@SD",Imperial Television (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Inkavision.pe@SD",Inkavision (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/inkavisionSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="IntuitivaTV.pe@SD",Intuitiva TV (720p)
+https://video2.lhdserver.es/cableperu/live.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="JN19.pe@SD",JN19 (1080p) [Not 24/7]
+https://servilive.com:3028/live/jntv19live.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="JN19.pe@SD",JN 19 (720p)
+http://187.102.210.46/JN19/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="JNETV.pe@SD",JNE TV (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/jnetv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="JuntosTV.pe@SD",Juntos TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/juntos_tv.stream/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="JusticiaTV.pe@SD",Justicia TV (1080p)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/justicia.stream/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Karibena.pe@SD",Karibena (720p)
+http://187.102.210.46/KARIBENA/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="KoraTV.pe@SD",Kora TV
+https://s3.tvdatta.com:3700/live/jjrtvlive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="LaFabulosaTV.pe@SD",La Fabulosa Radio y TV (720p)
+https://eu1.servers10.com:8081/8004/index.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="LiderTV.pe@SD",Lider TV (720p)
+https://chankillo.agenciastreaming.com/lidertv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="LotPlusTV.pe@SD",LotPlus TV (720p)
+https://ontvcable.streamottmas.workers.dev/ontvcable.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MasterTV.pe@SD",Master TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mastertvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MasterTV.pe@SD",Master TV (480p)
+https://live.obslivestream.com/mastertv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MediaTV.pe@SD",Media TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MegaTVJaen.pe@SD",Mega TV Jaen (720p) [Not 24/7]
+https://7.innovatestream.pe:19360/megatvjaen/megatvjaen.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MegaTVJaen.pe@SD",Mega TV Jaen (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MetropolitanadelCuzco.pe@SD",Metropolitana del Cuzco
+https://video1.earthcam.com/myearthcam/075ff02f78c35af55564cf3af3b3f750.flv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MielTV.pe@SD",Miel TV (720p) [Not 24/7]
+https://7.innovatestream.pe:19360/mieltv/mieltv.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MielTV.pe@SD",Miel TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MilenialTV.pe@SD",Milenial TV
+https://www.milenial.news/salida/milenial.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Millenium109FM.pe@SD",Millenium 109 FM
+https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MitosTV.pe@SD",MitosTV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/monitortvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="",MO Channel (720p)
+https://cloudvideo.servers10.com:8081/8070/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="MonterricoTV.pe@SD",Monterrico TV
+https://h.jcp.live.opencaster.com/play_src/index.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="Nativa.pe@SD",Nativa (720p) [Not 24/7]
+https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Nativa.pe@SD",Nativa (720p)
+http://187.102.210.46/NATIVATV/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="NativaTVSatipo.pe@SD",Nativa TV Satipo (720p) [Not 24/7]
+https://7.innovatestream.pe:19360/nativatv/nativatv.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="NativaTVSatipo.pe@SD",Nativa TV Satipo (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/nativachanchamayoSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="NeoTV.pe@SD",Neo TV (720p)
+http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="NeoTV.pe@SD",Neo TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="NZKTelevision.pe@SD",NZK Television (720p)
+https://eu1.servers10.com:8081/8258/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ONDADIGITAL.pe@SD",ONDA DIGITAL (720p)
+https://tv.ondadigital.pe/ondadigital/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="OndaTV.pe@SD",Onda TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="OvacionTV.pe@SD",Ovacion TV (720p) [Not 24/7]
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="OzonoTV.pe@SD",Ozono TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/ozonotv/playlist.m3u8
+
+
+#EXTINF:-1 group-title="peru regional" tvg-id="PiuraTV.pe@SD",PiuraTV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="PlaneaTV.pe@SD",Planea TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="PrattelTV.pe@SD",Prattel TV (720p)
+#EXTVLCOPT:http-referrer=https://www.pratteltv.lat
+https://183.bozztv.com/ssh101/ssh101/pratteltvperu/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Primavera15.pe@SD",Primavera 15
+https://mc.servidor.stream:19360/8244/8244.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="QollasuyoTV.pe@SD",Qollasuyo TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="QosqoTimes.pe@SD",Qosqo Times (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/qosqo/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="QosqoTimes.pe@SD",Qosqo Times
+https://stmv2.srvif.com/qtelevision/qtelevision/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="RealTelevision.pe@SD",Real Television (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RegionTVCallao.pe@SD",Region TV Callao (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RegionTVCallao.pe@SD",Region TV Callao
+https://servilive.com:3757/live/regiontvlive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RikuTV.pe@SD",Riku TV (1080p)
+https://amixtv.com:8081/rikutv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RikuTV.pe@SD",Riku TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/riku/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RNTelevision.pe@SD",RN Televisión (720p) [Not 24/7]
+https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RSelvaTV.pe@SD",RSelvaTV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RSelvaTV.pe@SD",RSelvaTV (720p)
+https://live.obslivestream.com/selvatv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RTP.pe@SD",RTP (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="RumbaMixTV.pe@SD",RumbaMix TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/mixtvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SelvaTV.pe@SD",SelvaTV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SelvaTV.pe@SD",SelvaTV
+https://videoserver.tmcreativos.com:19360/selvatv/selvatv.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SenalPeruTV.pe@SD",Señal Perú TV (404p) [Not 24/7]
+https://livestream.perucast.com/hls/stream.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SiscomTV.pe@SD",Siscom TV
+https://video2.lhdserver.es/siscomtv/live.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SolarTelevision.pe@SD",Solar Television (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SolarTelevision.pe@SD",Solar Television
+https://7.innovatestream.pe:19360/corporacionperiodistica/corporacionperiodistica.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SolTV.pe@SD",SolTV
+#EXTVLCOPT:http-referrer=https://soltvperu.com/
+https://live20.bozztv.com/giatv/giatv-soltvenvivo/soltvenvivo/chunks.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SqalaTV.pe@SD",Sqala TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="StudioPascoTV.pe@SD",Studio Pasco TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SuperCanal.pe@SD",Super Canal (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="SuperCanal.pe@SD",Super Canal (720p)
+https://live.obslivestream.com/supercanal/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TeleCentro.pe@SD",TeleCentro (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/telecentro/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TelecolorYurimaguas.pe@SD",Telecolor Yurimaguas (720p) [Not 24/7]
+https://live.obslivestream.com/telecolormux/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Telelima.pe@SD",Telelima (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Teleselva.pe@SD",Teleselva (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Teleselva.pe@SD",Teleselva
+https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TelesystemTV.pe@SD",Telesystem TV (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/telesystemSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TelevisionTarapoto.pe@SD",Television Tarapoto (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TelevisionTarapoto.pe@SD",Televisión Tarapoto (720p) [Not 24/7]
+https://ott1.hdlatam.tv/live_abr/webtvTarapotoPe/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TeveEmpresa.pe@SD",Teve Empresa (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Tevesur.pe@SD",Tevesur (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/tevesurSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TopTV.pe@SD",Top FM TV (240p) [Not 24/7]
+https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Trivu.pe@SD",Trivu (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/trivutv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Trivu.pe@SD",Trivu
+https://stream2.trivutv.com/memfs/1bc8358a-665e-4bc1-a580-e4fcb54b5103.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TurboMixRadioTV.pe@SD",Turbo Mix Radio TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/turbomixSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TurboMixRadioTV.pe@SD",Turbo Mix Radio TV (360p) [Not 24/7]
+https://7.innovatestream.pe:19360/turbomixoficial/turbomixoficial.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVBellaAsuncion.pe@SD",TV Bella Asuncion
+https://s2.tvdatta.com:3687/hybrid/play.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVCosmos.pe@SD",TV Cosmos (720p)
+https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVKaliente.pe@SD",TV Kaliente (720p)
+https://lbgo.bozztv.com/ssh101/ssh101/kalientecusco/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVMAR.pe@SD",TV MAR (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVMAX.pe@SD",TV MAX (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVNorteChiclayo.pe@SD",TV Norte Chiclayo (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="TVPeruanisima.pe@SD",TV Peruanisima (720p)
+https://k20.usastreams.com:8081/tvperuanisima/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVPlusChincha.pe@SD",TV+ Chincha (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/tvchincha/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVenLinea.pe@SD",TVenLinea (1080p)
+https://srt.tvdatta.com/tvenlinea/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="TVUNO.pe@SD",TVUNO (720p)
+https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
+
+#EXTINF:-1 group-title="peru regional" tvg-id="UnicentroTV.pe@SD",Unicentro TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/unicentroSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Unitel.pe@SD",Unitel (1080p)
+https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="UniversitariaTV.pe@SD",Universitaria TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/uraniotv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="UranioTV.pe@SD",Uranio TV (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="UranioTV.pe@SD",Uranio TV (Yurimaguas) (720p) [Not 24/7]
+https://live.obslivestream.com/uraniotv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ViaAltomayo.pe@SD",Vía Altomayo (720p) [Not 24/7]
+https://live.obslivestream.com/viaaltomayomux/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ViaTelevision.pe@SD",Vía Televisión (720P) [Not 24/7]
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
-#EXTINF:-1 tvg-id="Willax" tvg-name="Willax" tvg-logo="https://i.ibb.co/f0Wq889/images.jpg" group-title="Peru",Willax
-http://200.121.48.5:8081/play/a0ct/index.m3u8
-#EXTINF:-1 tvg-id="Warner" tvg-name="Warner" tvg-logo="https://i.ibb.co/hsyd80p/images-1.png" group-title="Pelicula",Warner
-http://190.216.162.153:8001/play/a03t/index.m3u8
-#EXTINF:-1 tvg-id="Wins" tvg-name="Wins" tvg-logo="https://i.ibb.co/CmHKj7g/descarga-3.png" group-title="Deporte",Wins
-http://200.121.48.5:8081/play/a0k2/index.m3u8
-#EXTINF:-1 tvg-id="YA Ucayali" tvg-name="YA Ucayall" tvg-logo="https://i.ibb.co/DtJfzF0/descarga-5.jpg" group-title="Peru",YA Ucayali
-https://eu1.servers10.com:8081/8180/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Vision.pe@SD",Vision (480p)
+https://lbgo.bozztv.com/ssh101/ssh101/visiononline/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="VisionSur.pe@SD",Vision Sur (720p)
+https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="VisionSur.pe@SD",Visión Sur TV (1080p) [Not 24/7]
+https://ott1.hdlatam.tv/live_abr/webtvVisionSur/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="VivaTVYurimaguas.pe@SD",Viva TV Yurimaguas (720p)
+https://live.obslivestream.com/vivatv/index.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="VivaTV.pe@SD",VivaTV (1080p)
+
+#EXTINF:-1 group-title="peru regional" tvg-id="VRCanal21Nasca.pe@SD",VR Canal 21 Nasca (720p)
+https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="WayraTV.pe@SD",Wayra TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/wayratv/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Wtv.pe@SD",Wtv (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/ncanalSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="YurimaguasTV.pe@SD",Yurimaguas TV (720p)
+https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="Yurivision.pe@SD",Yurivision (720p)
+https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ZeleveTV.pe@SD",Zeleve TV (720p)
+https://live-evg11.tv360.bitel.com.pe/bitel/zeleve/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="ZeleveTV.pe@SD",Zeleve TV
+https://7.innovatestream.pe:19360/zelevetv/zelevetv.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="GlobalTV.pe@SD",Global TV (1080p)
+https://cablered.iptvperu.tv:1936/cablered/global.stream/playlist.m3u8
+#EXTINF:-1 group-title="peru regional" tvg-id="WEST.pe@SD",WEST (1080p)
+https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
+
+           peru l1 max
+
+#EXTINF:-1 tvg-logo="-"  group-title="liga max",3002 L1 MAX  estable
+http://45.5.57.58:8000/play/a05u/index.m3u8
+#EXTINF:-1 group-title="liga max",L1a
+http://45.169.148.10:8044/play/a10e/index.m3u8
+#EXTINF:-1 group-title="liga max",01L1 MAX
+http://45.169.148.10:8044/play/a0x3/index.m3u8
+#EXTINF:-1 group-title="liga max",01L1
+http://45.173.201.19:5000/play/a0uw/index.m3u8
+#EXTINF:-1 group-title="liga max",02L1 MAX
+http://45.173.201.19:5000/play/a10y/index.m3u8
+#EXTINF:-1 group-title="liga max",03L1MAX
+http://45.173.201.19:5000/play/a03d/index.m3u8
+#EXTINF:-1 group-title="liga max",02L1
+http://45.232.151.14:8000/play/a0b0/index.m3u8
+#EXTINF:-1 group-title="liga max",LIGA MAX63  estable1
+http://45.173.203.73:12000/play/a0fr/index.m3u8
+#EXTINF:-1 group-title="liga max",03L11
+http://161.132.68.23:8000/play/a03b
+#EXTINF:-1 group-title="liga max",LIGA MAX67
+http://161.132.68.23:8000/play/a03a
+#EXTINF:-1 group-title="liga max",LIGA MAXX3
+http://167.249.29.111:8000/play/a09c/index.m3u8
+#EXTINF:-1 group-title="liga max",04L1
+http://181.78.42.163:8060/play/a003/index.m3u8
+#EXTINF:-1 group-title="liga max",04L1 MAX
+http://181.78.42.163:8060/play/a04c/index.m3u8
+#EXTINF:-1 group-title="liga max",05L1 MAX
+http://186.5.77.99:8000/play/a0qq/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MAaxx
+http://186.148.196.82:8001/play/ligamax1
+#EXTINF:-1 group-title="liga max",L1 MAX000
+http://190.60.59.60:8000/play/a0sv/index.m3u8
+#EXTINF:-1 group-title="liga max",05L1
+http://200.10.163.132:8000/play/a0g6/index.m3u8
+#EXTINF:-1 group-title="liga max",06L1 MAX
+http://200.10.163.132:8000/play/a0na/index.m3u8
+#EXTINF:-1 group-title="liga max",&T.01 - Liga1
+http://38.137.192.250:8000/play/a0c9
+#EXTINF:-1 group-title="liga max",&T.08 - LIGA 1 MAX
+http://38.137.192.250:8000/play/a0c5
+#EXTINF:-1 group-title="liga max",L1 MAX99
+http://38.52.200.209:8000/play/a069/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MAX5
+http://38.44.239.254:8000/play/a0c9
+#EXTINF:-1 group-title="liga max",*Liga 1 Max - Ficom
+http://38.137.192.250:8000/play/a0cw
+#EXTINF:-1 group-title="liga max",07L1
+http://38.19.213.78:8000/play/a00a/index.m3u8
+#EXTINF:-1 group-title="liga max",08L1 MAX
+http://38.19.213.78:8000/play/a04e/index.m3u8
+#EXTINF:-1 group-title="liga max",09L1 MAX
+http://38.43.132.201:8000/play/a038/index.m3u8
+#EXTINF:-1 group-title="liga max",0111 L1
+http://38.56.111.14:8000/play/a03k/index.m3u8
+#EXTINF:-1 group-title="liga max",0114 L1 MAX
+http://38.56.111.14:8000/play/a011/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MAX45
+http://138.99.179.64:8000/play/a005/index.m3u8
+#EXTINF:-1 group-title="liga max",08L1
+http://168.194.103.219:2550/play/a0b8/index.m3u8
+#EXTINF:-1 group-title="liga max",09L1 MAX     estable
+http://168.194.103.219:2550/play/a0a7/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MAX22
+http://179.1.146.22:8000/play/a0q9/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 Max 00
+http://179.1.146.22:8000/play/a0fv/index.m3u8
+#EXTINF:-1 group-title="liga max",Liga1 HD
+http://179.51.160.246:8888/play/a00g/index.m3u8
+#EXTINF:-1 group-title="liga max",Liga1 Max HD
+http://179.51.160.246:8888/play/a00h/index.m3u8
+#EXTINF:-1 group-title="liga max",10Liga1 Max   estable
+http://181.65.207.51:8000/play/a057
+#EXTINF:-1 group-title="liga max",09L1
+http://190.108.80.138:8000/play/a0iq/index.m3u8
+#EXTINF:-1 group-title="liga max",11 L1 MAX
+http://190.108.80.138:8000/play/a0j8/index.m3u8
+#EXTINF:-1 group-title="liga max",10 L1
+http://190.108.83.69:8000/play/a08s/index.m3u8
+#EXTINF:-1 group-title="liga max",12L1 MAX
+http://190.108.83.69:8000/play/a083/index.m3u8
+#EXTINF:-1 group-title="liga max",11 L1
+http://190.108.93.180:8000/play/a003/index.m3u8
+#EXTINF:-1 group-title="liga max",13 L1 Max       estable
+http://190.108.93.180:8000/play/a034/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MA.01
+http://190.117.20.37:8000/play/a08c/index.m3u8
+#EXTINF:-1 group-title="liga max",L1 MAX45
+http://190.117.20.37:8000/play/a08c/index.m3u8
+#EXTINF:-1 group-title="liga max",14 L1 MAX
+http://179.60.190.252:8000/play/a0gj/index.m3u8
+#EXTINF:-1 group-title="liga max",12 L1
+http://177.53.152.117:8000/play/a03v/index.m3u8
+#EXTINF:-1 group-title="liga max",13 L1
+http://181.65.191.173:8069/play/a0go
+#EXTINF:-1 group-title="liga max",15 L1 MAX
+http://181.65.191.173:8069/play/a0ge
+#EXTINF:-1 group-title="liga max",LIGA1MAX PM
+http://181.65.191.173:8069/play/a093
+#EXTINF:-1 group-title="liga max",14L1
+http://200.10.163.132:8000/play/a0g6/index.m3u8
+#EXTINF:-1 group-title="liga max",16 L1 MAX
+http://200.10.163.132:8000/play/a0ji/index.m3u8
+#EXTINF:-1 group-title="liga max",17L1 MAX
+http://200.10.163.132:8000/play/a0na/index.m3u8
+#EXTINF:-1 group-title="liga max",LIGA 1 
+http://38.250.175.16:2220/play/a002/index.m3u8
+#EXTINF:-1 group-title="liga max",LIGA 1 MAX
+http://38.250.175.16:2220/play/a001/index.m3u8
+
+
+           REPUBLICA DOMINICANO
+
+
+#EXTINF:-1 group-title="republica dominicano",color vision
+http://45.167.1.138:8000/play/a037
+#EXTINF:-1 group-title="republica dominicano",digital vision
+http://45.167.1.138:8000/play/a021
+#EXTINF:-1 group-title="republica dominicano",CDTV
+http://38.95.86.24:61400/play/a07g/index.m3u8
+#EXTINF:-1 group-title="republica dominicano",certv
+http://38.95.86.24:61400/play/a04k/index.m3u8
+#EXTINF:-1 group-title="republica dominicano",cdn
+http://45.167.1.138:8000/play/a038
+#EXTINF:-1 group-title="republica dominicano",rnn
+http://45.167.1.138:8000/play/a021
+#EXTINF:-1 group-title="republica dominicano",tele antilla
+http://45.167.1.138:8000/play/a00r
+#EXTINF:-1 group-title="republica dominicano",tele micro
+http://45.167.1.138:8000/play/a036
+#EXTINF:-1 group-title="republica dominicano",tele centro
+http://45.167.1.138:8000/play/a026
+#EXTINF:-1 group-title="republica dominicano",tele sistema
+http://45.167.1.138:8000/play/a00t
+#EXTINF:-1 group-title="republica dominicano",tele vida
+http://45.167.1.138:8000/play/a005
+#EXTINF:-1 group-title="republica dominicano",tele union
+http://45.167.1.138:8000/play/a027
+#EXTINF:-1 group-title="republica dominicano",tele univweso
+http://45.167.1.138:8000/play/a023
+
+            MEXICO
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/82NLtBv/images-3.jpg"  group-title="mexico",Azteca7
+http://45.190.187.183:8080/play/a1q3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2P49gZJ/descarga-21.jpg"  group-title="mexico",Azmundo
+http://45.190.187.183:8080/play/a1as
+#EXTINF:-1 tvg-logo="https://i.ibb.co/3MKnSC2/descarga-49.png"  group-title="mexico",Azcorazon
+http://45.167.1.138:8000/play/a014
+#EXTINF:-1 tvg-logo="-"  group-title="mexico",ADN
+http://45.190.187.183:8080/play/a1q4
+#EXTINF:-1 tvg-logo="https://i.ibb.co/x8cQnFmB/bitme.png"  group-title="mexico",BITIME
+http://38.156.13.106:8888/play/a05r/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Np180cV/Canal-5-M-xico-2007.png"  group-title="mexico",canal cinco
+
+#EXTINF:-1 tvg-logo="-"  group-title="mexico", MX
+http://45.190.187.183:8080/play/a1nr
+#EXTINF:-1 tvg-logo="-"  group-title="mexico",Canal 10 HD
+http://45.190.187.183:8080/play/a1pt
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mXx1FSt/descarga-48.png"  group-title="mexico",Canal Las Estrellas
+http://45.70.168.162:12367/play/a01j/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mXx1FSt/descarga-48.png"  group-title="mexico",Canal Las Estrella
+http://45.171.64.30:2000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GrwhBH0/images.png"  group-title="mexico",Canal imagen
+http://38.59.135.250:8001/play/a0d5/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GrwhBH0/images.png"  group-title="mexico",Canal imagen1
+http://45.171.64.30:2000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="mexico",Canal 6
+http://45.171.64.30:2000/play/a039/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/d4Ny5ZvR/unnamed.png"  group-title="mexico", milenio
+http://38.59.135.250:8001/play/a0dm/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="mexico", once
+http://38.59.135.250:8001/play/a0bq/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2H678SM/uno.jpg" group-title="mexico",AZTECA UNO
+http://38.59.135.250:8001/play/a0cc/index.m3u8
+#EXTINF:-1 tvg-logo="-"  group-title="mexico",CANAL 22
+http://38.59.135.250:8001/play/a0d7/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dDCybPM/descarga-1.png"  group-title="mexico",Foro Tv Televisa
+http://38.65.175.80:8000/play/a0ny/index.m3u8
+
+            NICARAGUA
+
+#EXTINF:-1 tvg-logo="-"  group-title="nicaragua",canal 2
+http://45.167.1.138:8000/play/a035
+#EXTINF:-1 group-title="nicaragua",canal 4
+http://45.167.1.138:8000/play/a040
+#EXTINF:-1 group-title="nicaragua",canal 8
+http://45.167.1.138:8000/play/a01z
+#EXTINF:-1 group-title="nicaragua",canal 13
+http://45.167.1.138:8000/play/a025
+#EXTINF:-1 group-title="nicaragua",canal 14
+http://45.167.1.138:8000/play/a00u
+#EXTINF:-1 group-title="nicaragua",Nicarao TV
+http://45.190.187.183:8080/play/a1ol
+
+
+            SALVADOR
+
+#EXTINF:-1 tvg-logo="-"  group-title="salvador",tvoriente esa
+http://45.167.1.138:8000/play/a03x
+#EXTINF:-1 group-title="salvador",esa 2
+http://45.167.1.138:8000/play/a033
+#EXTINF:-1 group-title="salvador",esa 4
+http://45.167.1.138:8000/play/a032
+#EXTINF:-1 group-title="salvador",esa 6
+http://45.167.1.138:8000/play/a01w
+#EXTINF:-1 group-title="salvador",esa 12
+http://45.167.1.138:8000/play/a01x
+#EXTINF:-1 group-title="salvador",esa 21
+http://45.167.1.138:8000/play/a041
+#EXTINF:-1 group-title="salvador",vtv 35 esa
+http://45.167.1.138:8000/play/a02a
+
+            venezuela
+
+#EXTINF:-1 tvg-logo="-"  group-title="venezuela",Televen
+http://45.226.205.121:48000/play/a0dl/index.m3u8
+#EXTINF:-1 group-title="venezuela",Televen
+http://45.226.205.121:48000/play/a0dl/index.m3u8
+#EXTINF:-1 group-title="venezuela",Televicentro
+http://45.226.205.121:48000/play/a08u/index.m3u8
+#EXTINF:-1 group-title="venezuela",Venevision
+http://45.226.205.121:48000/play/a0dj/index.m3u8
+#EXTINF:-1 group-title="venezuela",Venevision 
+http://45.226.205.121:48000/play/a09e/index.m3u8
+#EXTINF:-1 group-title="venezuela",TELESUR
+http://45.226.205.121:48000/play/a0dp/index.m3u8
+
+            ESPAÑA
+
+#EXTINF:-1 group-title="españa",24h HD
+http://188.190.126.47:8010/play/a003/index.m3u8
+#EXTINF:-1 group-title="españa",6ter
+http://188.190.126.47:8010/play/a01v/index.m3u8
+#EXTINF:-1 group-title="españa",A Punt HD
+http://188.190.126.47:8010/play/a013/index.m3u8
+#EXTINF:-1 group-title="españa",A3Series
+http://188.190.126.47:8010/play/a00o/index.m3u8
+#EXTINF:-1 group-title="españa",Antena 3
+http://188.190.126.47:8010/play/a007/index.m3u8
+#EXTINF:-1 group-title="españa",Arte
+http://188.190.126.47:8010/play/a01t/index.m3u8
+#EXTINF:-1 group-title="españa",BOM
+http://188.190.126.47:8010/play/a015/index.m3u8
+#EXTINF:-1 group-title="españa",BeMad tv HD
+http://188.190.126.47:8010/play/a00p/index.m3u8
+#EXTINF:-1 group-title="españa",Boing
+http://188.190.126.47:8010/play/a00w/index.m3u8
+#EXTINF:-1 group-title="españa",CBBC
+http://188.190.126.47:8010/play/a01a/index.m3u8
+#EXTINF:-1 group-title="españa",CBEEBIES
+http://188.190.126.47:8010/play/a019/index.m3u8
+#EXTINF:-1 group-title="españa",clan
+http://190.112.202.42:8000/play/a092/index.m3u8
+#EXTINF:-1 group-title="españa",Clan HD
+http://188.190.126.47:8010/play/a00k/index.m3u8
+#EXTINF:-1 group-title="españa",Cuatro HD
+http://188.190.126.47:8010/play/a00f/index.m3u8
+#EXTINF:-1 group-title="españa",DKISS
+http://188.190.126.47:8010/play/a00j/index.m3u8
+#EXTINF:-1 group-title="españa",DMAX
+http://188.190.126.47:8010/play/a010/index.m3u8
+#EXTINF:-1 group-title="españa",Divinity
+http://188.190.126.47:8010/play/a00d/index.m3u8
+#EXTINF:-1 group-title="españa",Energy
+http://188.190.126.47:8010/play/a00v/index.m3u8
+#EXTINF:-1 group-title="españa",FDF
+http://188.190.126.47:8010/play/a00c/index.m3u8
+#EXTINF:-1 group-title="españa",ITV 1
+http://188.190.126.47:8010/play/a01b/index.m3u8
+#EXTINF:-1 group-title="españa",ITV 2
+http://188.190.126.47:8010/play/a01c/index.m3u8
+#EXTINF:-1 group-title="españa",ITV 3
+http://188.190.126.47:8010/play/a01d/index.m3u8
+#EXTINF:-1 group-title="españa",L'Equipe
+http://188.190.126.47:8010/play/a01z/index.m3u8
+#EXTINF:-1 group-title="españa",LCI
+http://188.190.126.47:8010/play/a01k/index.m3u8
+#EXTINF:-1 group-title="españa",LCP
+http://188.190.126.47:8010/play/a01j/index.m3u8
+#EXTINF:-1 group-title="españa",La 1 HD
+http://188.190.126.47:8010/play/a004/index.m3u8
+#EXTINF:-1 group-title="españa",La 1 UHD
+http://188.190.126.47:8010/play/a00l/index.m3u8
+#EXTINF:-1 group-title="españa",La 2 HD
+http://188.190.126.47:8010/play/a005/index.m3u8
+#EXTINF:-1 group-title="españa",La 8 Mediterráneo HD
+http://188.190.126.47:8010/play/a014/index.m3u8
+#EXTINF:-1 group-title="españa",M6
+http://188.190.126.47:8010/play/a01r/index.m3u8
+#EXTINF:-1 group-title="españa",MEGA
+http://188.190.126.47:8010/play/a00t/index.m3u8
+#EXTINF:-1 group-title="españa",RMC Découverte
+http://188.190.126.47:8010/play/a021/index.m3u8
+#EXTINF:-1 group-title="españa",RMC LIFE
+http://188.190.126.47:8010/play/a020/index.m3u8
+#EXTINF:-1 group-title="españa",RMC STORY
+http://188.190.126.47:8010/play/a022/index.m3u8
+#EXTINF:-1 group-title="españa",Realmadrid TV HD
+http://188.190.126.47:8010/play/a00q/index.m3u8
+#EXTINF:-1 group-title="españa",SQUIRREL
+http://188.190.126.47:8010/play/a00y/index.m3u8
+#EXTINF:-1 group-title="españa",SQUIRREL2
+http://188.190.126.47:8010/play/a00z/index.m3u8
+#EXTINF:-1 group-title="españa",TEN
+http://188.190.126.47:8010/play/a00r/index.m3u8
+#EXTINF:-1 group-title="españa",TF1
+http://188.190.126.47:8010/play/a01g/index.m3u8
+#EXTINF:-1 group-title="españa",TF1 Séries Films
+http://188.190.126.47:8010/play/a01y/index.m3u8
+#EXTINF:-1 group-title="españa",TRECE
+http://188.190.126.47:8010/play/a00u/index.m3u8
+#EXTINF:-1 group-title="españa",Telecinco HD
+http://188.190.126.47:8010/play/a00e/index.m3u8
+#EXTINF:-1 group-title="españa",VEO 7
+http://188.190.126.47:8010/play/a011/index.m3u8
+#EXTINF:-1 group-title="españa",W9
+http://188.190.126.47:8010/play/a01s/index.m3u8
+#EXTINF:-1 group-title="españa",franceinfo:
+http://188.190.126.47:8010/play/a01o/index.m3u8
+#EXTINF:-1 group-title="españa",laSexta
+http://188.190.126.47:8010/play/a008/index.m3u8
+#EXTINF:-1 group-title="españa",neox
+http://188.190.126.47:8010/play/a009/index.m3u8
+#EXTINF:-1 group-title="españa",nova
+http://188.190.126.47:8010/play/a00a/index.m3u8
+#EXTINF:-1 group-title="españa",tdp HD
+http://188.190.126.47:8010/play/a002/index.m3u8
+
+#EXTINF:-1 group-title="españa",INFAST
+http://167.250.133.214:8000/play/a05c
+#EXTINF:-1 group-title="españa",INTROBLE
+http://167.250.133.214:8000/play/a05d
+#EXTINF:-1 group-title="españa",INWONDER
+http://167.250.133.214:8000/play/a05b
+
+          
+#EXTINF:-1 group-title="pluto",comedia a la vestia
+https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv animales
+https://jmp2.uk/plu-600ae6a78d801e0007117d21.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv catastrofe
+https://jmp2.uk/plu-645a309c5a0cd5000873f609.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv cine romant
+https://jmp2.uk/plu-5f1ac9a2d3611d0007a844bb.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv cocina
+https://jmp2.uk/plu-5f1acdaa8ba90f0007d5e760.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv comedia in spain
+https://jmp2.uk/plu-5f1abce155a03d0007718834.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv diseña 
+https://jmp2.uk/plu-64db2e0835425100080f2f5a.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv gore & slacher
+https://jmp2.uk/plu-66b0dfa1d512590008bfa7fd.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv kids clasico
+https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv motor
+https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv series y criminales
+https://jmp2.uk/plu-65cf6ab58145cb0008129ca8.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv teen
+https://jmp2.uk/plu-63eb944dc111bc0008fe7021.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv telenovela clasica
+https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv zombi
+https://jmp2.uk/plu-65786888b228b7000843ad9a.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv archivo del fbi
+https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8
+#EXTINF:-1 group-title="pluto",pluto tv asesinato de midsomer
+https://jmp2.uk/plu-5f1aca8310a30e00074fab92.m3u8
+
+
+
+
+#EXTINF:-1 group-title="Doramas / Asia" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/18918110-1ab1-4aa8-9879-24473b095497.jpeg", K-Drama+ (Rakuten)
+https://ca7c8b78.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0tEcmFtYV9ITFM/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" group-title="Doramas / Asia",Series K-Drama
+https://jmp2.uk/stvp-ES200040YF
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700005ME_20251013T053458SQUARE.png" group-title="Doramas / Asia",NEW KPOP
+https://jmp2.uk/stvp-ES1700005ME
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD4100001DU_20251013T053448SQUARE.png" group-title="Doramas / Asia",K-Drama+
+https://jmp2.uk/stvp-ESBD4100001DU
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200041FT_20260127T040140SQUARE.png" group-title="Doramas / Asia",Series K-Comedia Romántica
+https://jmp2.uk/stvp-ES200041FT
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="Doramas / Asia",KPOP TV Play
+https://183.giatvcdn.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20250826T004843SQUARE.png" group-title="Doramas / Asia",Coreano by CJ ENM
+https://jmp2.uk/stvp-ES1700003C6
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gLXM64Zm/Mundo-series.png" group-title="Doramas / Asia", Mundo Series
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e3189902-0967-48a7-9d32-9401e34471c6/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3900001QG_20251125T101427SQUARE.png" group-title="Doramas / Asia",K-POP by CJ ENM
+https://jmp2.uk/stvp-ES3900001QG
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES170000433_20251013T053454SQUARE.png" group-title="Doramas / Asia" , NEW K-MOVIES (SUB)
+https://jmp2.uk/stvp-ES170000433
+
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/81260d9f-23aa-4dd7-86c1-a898cab5379f.jpeg" group-title="Doramas / Asia",Rakuten VIKI (SUB)
+https://b8ee598f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1Jha3V0ZW5WaWtpX0hMUw/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="Doramas / Asia", Kpop Mix
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
+
+#EXTINF:-1 tvg-logo="-"group-title="Doramas / Asia",CCTV-Storm Music
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+
+#EXTINF:-1 tvg-logo="-" group-title="Doramas / Asia",B4U Music APAC 
+https://cdn.pishow.tv/ott/live/415/master.m3u8
+
+#EXTINF:-1 tvg-logo="-" group-title="Doramas / Asia",Navez Mix TV
+https://livefta.malimarcdn.com/ftaedge00/ohmuanglao.stream/chunklist.m3u8
+
+
+
+
+#EXTINF:-1 group-title="Fashion" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/7995fcb8-ac5f-494c-8384-53e8f0a19cf6-fashion-tv-1602688597.jpeg", Fashion TV
+https://amg01546-amg01546c1-rakuten-gb-9592.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-rakutengb/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://energy-tv.com/assets/img/canales/CanalFashion.jpg" group-title="Fashion",EnergyTV Fashion
+https://59ec5453559f0.streamlock.net/energytvfashion/smil:WEB/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HTxJBRY3/Miami-TV-Models.png" group-title="Fashion",MiamiTV Models
+https://webstream.miamitv.com/miamitvmodels/_definst_/models/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DPmG00DN/Miami-TV-Fashion.png" group-title="Fashion",MiamiTV Fashion
+https://webstream.miamitv.com/miamitvfashion/_definst_/fashion/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://meganetfun.com/storage/channel-logos/X9JsfOvXbgBGiVjXkUPDp35mW42qSRYmjjr6LsQS.png" group-title="Fashion",Plous TV 
+https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
+
+#EXTINF:-1 group-title="Fashion" tvg-logo="https://a.jsrdn.com/hls/22882/chicas-guapas-tv/logo_20250513_211005_70.png", Chicas Guapas TV
+https://chg-chgtv.otteravision.com/chg/chgtv/chgtv.m3u8
+
+
+#EXTINF:-1 group-title="Cine / Series", Boreal (Internacional)
+https://edge.essastream.com/borealtelevision/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f6/RetroTV_logo.png" group-title="Cine / Series", Retro TV
+https://stream.enlineatv.net/hls/retrotv/1_2/index.m3u8
+
+EXTINF:-1 group-title="Cine / Series",American TV
+https://183.giatvcdn.com/ssh101/ssh101/americantv006/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series",Canela Pasión Latina
+https://amg00658-amg00658c99-canelatv-international-7218.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-canelatvinternational/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series",Canela Pasión Turca
+https://amg00658-amg00658c100-canelatv-international-7939.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionturca-canelatvinternational/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series",Thema Vive Kanal Drama
+https://amg01602-amg01602c2-canelatv-international-5561.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-themavivekanalddrama-canelatvinternational/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series", Boreal (Internacional)
+https://edge.essastream.com/borealtelevision/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series", El Mago TV 2
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
+
+EXTINF:-1 group-title="Cine / Series",American TV
+https://183.giatvcdn.com/ssh101/ssh101/americantv006/playlist.m3u8
+
+#EXTINF:-1 group-title="Cine / Series",Canela Pasión Latina
+https://amg00658-amg00658c99-canelatv-international-7218.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionlatina-canelatvinternational/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA979/0-16x9.jpg"width=160&updatedTime=0&dt=Web" group-title="Cine / Series",Canela Pasión Turca
+https://amg00658-amg00658c100-canelatv-international-7939.playouts.now.amagi.tv/playlist/amg00658-canelamediafast-pasionturca-canelatvinternational/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Cine / Películas", ENT Channel
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/entf.png" group-title="Cine / Películas", ENT Family
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-extreme.png" group-title="Cine / Películas",ENT Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-comedy.png" group-title="Cine / Películas",ENT Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-movies.png" group-title="Cine / Películas",ENT Móvies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-drama.png" group-title="Cine / Películas",ENT Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-classic.png" group-title="Cine / Películas",ENT Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.40mediagroup.com/images/channels/ent-life.png" group-title="Cine / Películas",ENT Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981672636/d7b724f5088f_480_270.jpeg" group-title="Cine / Películas",+ Movie Accion
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/N09XXSpN/1125-294x165-FFFFFF.png" group-title="Cine / Películas", FMTV Mundo (Cadena Internacional)
+https://s2.tvdatta.com:3307/live/fmtvmatrizlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5XGNHpRF/Ipersonica.png" group-title="Cine / Películas", Ipersonica
+https://183.giatvcdn.com/ssh101/ssh101/ipersonica/playlist.m3u8
+
+
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208138.png?1785464177" group-title="Cine / Películas", MAXC TV
+https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/209163.png?1785464337" group-title="Cine / Películas", MAX2 TV
+https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208817.png?1785464695" group-title="Cine / Películas", MAXC Family TV
+https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/208138.png?1785464177" group-title="Cine / Películas", MAXC Comedy TV
+https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/142-6819ed2226a9f.png" group-title="Cine / Películas",AllyTV
+https://micanal.ovh/livestreams/142.RZYR3NWFIHKH.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/l3rdme1.png" group-title="Cine / Películas", Tele Clásicos
+https://183.giatvcdn.com/giatvplayout7/giatv-211454/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCwRZms0/14.png" group-title="Cine / Películas", MultiVox Accion
+https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/DP6HmDV.png" group-title="Cine / Películas", Imagen Universal (Rep. Dominicana)
+https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xFCS7wM/GAMTVCR.png" group-title="Cine / Películas", GAMTV.cr (Costa Rica)
+https://v2.azulstream.com:8081/gamtv/gamtv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/5qlVblr.png" group-title="Cine / Películas", VB Media TV (México)
+https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/212242.png?1790729489" group-title="Cine / Películas", TV Clasicos
+https://183.giatvcdn.com/giatvplayout7/giatv-212242/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/G6SnV75.png" group-title="Cine / Películas", Canal Teleclasica (México)
+https://vtm1.msinteractiva.com/teleclasica/teleclasica/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Ps0Z6mkD/Exito-Multimedia.png" group-title="Cine / Películas", Exito Multimedia (Paraguay)
+https://edge.enhdtv.com/exitotv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/M5PvB8Jk/nomtv.jpg" group-title="Cine / Películas", Universo TV MTV 93.1 (Argentina)
+https://183.giatvcdn.com/giatv/giatv-universotv/universotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kDT6CmRVDK9W2rZUHWkHu9wlVZTT61VIlrx0s04qGiKfM=s900-c-k-c0x00ffffff-no-rj" group-title="Cine / Películas",Unyka TV [No 24/7]
+https://183.giatvcdn.com/giatvplayout7/giatv-208146/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/8j2npVc.png" group-title="Cine / Películas", FilmRise Películas Gratis
+https://d3rciv7av2te5a.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-plex/master.m3u8?ads.xumo_channelId=88889309
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="Cine / Películas", Popcorn Central
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=16640
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/NnCr3L6G/25faaf3db0e171a0cee03bbc6d9981b0.png" group-title="Cine / Películas", Cindie Lite
+https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/387.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OMQq19N.png" group-title="Cine / Películas", Runtime Español
+https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dVqczbhQ/ESBC2700003T8-20241022T050457SQUARE.png" group-title="Cine / Películas", Bjgtjme Películas Gratis
+https://76af1d7e277b46a58a41c188c3ea4117.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/Samsung-es_BjgtjmePeliculasGratis/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767644988528/aceceab14c39_480_270.png" group-title="Cine / Películas", Creo Latino
+https://live-evg5.tv360.bitel.com.pe/bitel/CreoLatinoSRT/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://provider-static.plex.tv/epg/cms/production/48f00403-c73e-4fd5-9303-c3095bc5dcfa/Cine-Estrella-Horizontal-1920-x-1080_-_Erick_Ramirez.jpg" group-title="Cine / Películas", Cine Estrella
+https://amg00567-estrellamedia-cineestrella-lgus-urymg.amagi.tv/playlist/amg00567-estrellamedia-cineestrella-lgus/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5WLzqRXY/Latino-Classic-TV.png" group-title="Cine / Películas", Latino Classic TV
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4d419a88-a62c-496f-b8a1-984e746f8259/manifest.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/7xdSqFSk/CINE-EN-ESPANOL.png" group-title="Cine / Películas", Cine en Español
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e46f27a915f9b5184e9a.m3u8?X-Plex-Token=bzXsyCYJ-nkBVKHm7df_
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/fz6bFWLw/Logo-estatico-full-color-1-e1738953849431.png" group-title="Cine / Películas", Todo Cine
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-644c446d7472b186783f359e.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kV2YQv6r/Logo-cine-de-horror-Mayo5.png" group-title="Cine / Películas", Cine de Horror
+https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-64e6e2f04a5e9b4cedc6d52b.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/eWtoHDM.png" group-title="Cine / Películas", Cine de Terror Español
+https://183.giatvcdn.com/giatvplayout7/giatv-211420/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/pptv/212244.png?1790729831" group-title="Cine / Películas", TerrorTV
+https://183.giatvcdn.com/giatvplayout7/giatv-212244/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981478762/e86edd653d89_480_270.jpeg" group-title="Cine / Películas",Movie Terror
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/yx0fLNBc/mytime-movie-network-México-mx.png" group-title="Cine / Películas", MyTime Movie Network (México)(ES)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/YECKAbCgFevzZ29V9z63YYJBzO_2PHeK42PRTrTirgg.jpg" group-title="Cine / Películas", MyTime Movie Network (RuntimeTV)(ES)
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00500-studiocitypictu-mytimespanish-runtimees/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2800001G7_20250624T022314SQUARE.png" group-title="Cine / Películas", Planeta de Cine (ES)
+https://jmp2.uk/stvp-ES2800001G7
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700011AZ_20241022T050514SQUARE.png" group-title="Cine / Películas", Cines Verdi TV (ES)
+https://jmp2.uk/stvp-ESBC2700011AZ
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700012RP_20241022T050510SQUARE.png" group-title="Cine / Películas", Cine Feel Good – Verdi TV (ES)
+https://jmp2.uk/stvp-ESBC2700012RP
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qBZbx9Ts/artflix-es.png" group-title="Cine / Películas", Artflix - Películas Clásicas (ES)
+https://90f79c4ea0dc44b783cdb19b0f10fc2c.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/LG-es_ARTFLIXPeliculasClasicas/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC2700002LO_20260310T031628SQUARE.png" group-title="Cine / Películas", Grjngo - Películas Del Oeste
+https://jmp2.uk/stvp-ESBC2700002LO
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300005G7_20260127T040149SQUARE.png" group-title="Cine / Películas", Cine Western
+https://jmp2.uk/stvp-ES2300005G7
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/8TkPVFG/west.png" group-title="Cine / Películas",WEST TV
+http://181.224.255.210:8001/play/a0rq/index.m3u8?hls
+
+#EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/adf6b2f1-7802-449a-a5ea-627a68bfb0c7.jpeg" group-title="Cine / Películas",Grjngo Western
+https://86ebcafef90e449fbb9439c196e7d149.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-es_GrjngoPeliculasDelOeste-1/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/2c7d3efb-0e8c-49b8-a130-05f95b4c53ba.jpeg" group-title="Cine / Películas",Cine Friki
+https://zylo-cinefriki-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-zylo-cinefriki-rakuten/CDN/master.m3u8?ads_amagi_channel_id=851
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/tRxHc5MZ/Diseno-sin-titulo(9).png" group-title="Cine / Películas", Cosmos TV (Formosa / Argentina)[No 24/7]
+https://canaletaplus.com:3922/hybrid/play.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/WvksP6FB/Fabian-Vision.png" group-title="Cine / Películas", Fabian Vision [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/fabiantv182/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0c/Marvel_Cinematic_Universe_logo.png" group-title="Cine / Películas", MCU TV [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/F2rdjwJ.png" group-title="Cine / Películas", TV Retro Palmares [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/tvretropalm2020/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://onzatv.com/wp-content/uploads/2025/02/cropped-fav.Onza-tv-2.png" group-title="Cine / Películas", Canal Onza TV [No 24/7]
+https://streaming.hostpannel.lat/hls/video_156/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg" group-title="Cine / Películas", Mega Cine TV [No 24/7]
+https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/43/1/wow-sky-logo-png_seeklogo-439511.png" group-title="Cine / Películas", WOW Movies [No 24/7]
+https://183.giatvcdn.com/giatv/giatv-wowmovies/wowmovies/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/43/1/wow-sky-logo-png_seeklogo-439511.png" group-title="Cine / Películas", WOW Movies SD [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/wowchannelsd/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPRPzJdX/maxtvmovies.jpg" group-title="Cine / Películas", MAXTV Movies [No 24/7]
+https://tvstreaming.albpo.com/memfs/8d987761-7923-4532-a95d-20723ae95374.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPRPzJdX/maxtvmovies.jpg" group-title="Cine / Películas", MAXTV Retro [No 24/7]
+https://tvstreaming.albpo.com/memfs/b55226da-30ec-434a-9090-166df8a37d5b.m3u8
+
+#EXTINF:-1 tvg-logo="https://mejoresradioytv.com/wp-content/uploads/2025/01/Canal-69.jpg" group-title="Cine / Películas", Canal 69 TV [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/canal69tv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mhbERF9.jpg" group-title="Cine / Películas", Pantalla Clásica [No 24/7] (Ecuador)
+https://183.giatvcdn.com/ssh101/ssh101/pantallaclasics/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/DbjywI3.png" group-title="Cine / Películas", Codigo TV [No 24/7](Rep. Dominicana)
+https://edge.essastream.com/codigotv/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Q30mq4cv/PRITV.png" group-title="Cine / Películas", PRITV [No 24/7]
+https://183.giatvcdn.com/ssh101/ssh101/tv1251master/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Xtu85tb.png" group-title="Cine / Películas", NEO TV Digital [No 24/7]
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ez1NxwJ.jpg" group-title="Cine / Películas", Marca TV [No 24/7] (Cotopaxi)
+http://200.7.219.221:8088/live/livetv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/rwS082hL/atacama-tv.png" group-title="Cine / Películas", Atacama TV [Not 24/7] (Copiapó - Atacama)
+https://v4.tustreaming.cl/atacamatv/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Cine / Películas", Metro TV [No 24/7]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=	https://www.dens.tv/
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
+
+#EXTINF:-1 tvg-logo="https://cdn.m3u.cl/logo/465_Retro_Plus_TV_Senal_3.png" group-title="Cine / Películas", Retro Plus TV 3 [No 24/7]
+https://srt01.logicahost.com.br/senal3/index.m3u8?ChileTv
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/ZDenyAE.png" group-title="Cine / Películas", TeleCinco Trelew [No 24/7](Chubut / Argentina)
+https://stmvideo1.livecastv.com/tele5trelew/tele5trelew/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bwNtF8S5/20.png" group-title="Cine / Películas", MultiVox La India (SUB/IA DUB)
+https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBC40000248_20250107T024921SQUARE.png" group-title="Cine / Películas", Action Movie Channel (SUB)
+https://jmp2.uk/stvp-ESBC40000248
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW9J1y-moi-CL2io9f_5CSDsZhNt3w4oOWrqazKULZUdL6p3LqIDmsKdJ_&s=10" group-title="Cine / Películas",rumba TV cine
+https://tv.sistemasandinos.org/rumbatv/video.m3u8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
