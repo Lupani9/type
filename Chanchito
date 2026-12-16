@@ -145,7 +145,7 @@ https://www.twitch.tv/shinchan_oficial
 https://www.twitch.tv/yugioh_castellano
 
 
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",AVI
+#EXTINF:-1 tvg-logo="https://i.ibb.co/XkDqqsWV/images-5.png" group-title="pelicula sd",AVI
 http://167.250.133.214:8000/play/a053
 #EXTINF:-1 tvg-logo="https://i.ibb.co/RQtPD7P/descarga-3.png" group-title="pelicula sd",AE Mundo
 http://45.70.168.162:12367/play/a00h/index.m3u8
@@ -171,7 +171,7 @@ http://38.250.175.16:2220/play/a03w/index.m3u8
 http://38.156.13.106:8888/play/a05m/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2JGGStF/images-1.jpg" group-title="pelicula sd",CINE PREMIUM
 http://167.250.133.214:8000/play/a02b
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",CINE LATINO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QjmwX903/images-4.png" group-title="pelicula sd",CINE LATINO
 http://38.156.13.106:8888/play/a07p/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Tc2H95H/images-1.jpg" group-title="pelicula sd",CINECANAL
 http://38.156.13.106:8888/play/a072/index.m3u8
@@ -216,7 +216,7 @@ http://192.141.98.91:8000/play/a1tk/index.m3u8
 http://192.141.98.91:8000/play/a1p6/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/sC0n4S9/descarga-5.png" group-title="pelicula sd",1HBO xtreme
 http://192.141.98.91:8000/play/a1xw/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Eurochannel
+#EXTINF:-1 tvg-logo="https://i.ibb.co/SybJXmj/descarga-1.png" group-title="pelicula sd",Eurochannel
 http://45.186.254.75:8000/play/a0bl/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DDxpsqv/descarga-18.jpg." group-title="pelicula sd",Europa Europa
 http://45.186.254.75:8000/play/a03l/index.m3u8
@@ -224,7 +224,7 @@ http://45.186.254.75:8000/play/a03l/index.m3u8
 http://38.156.13.106:8888/play/a07c/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/XL3BPS1/descarga-7.jpg" group-title="pelicula sd",Golden Edge
 http://38.156.13.106:8888/play/a01v/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",MULTI PREMIER
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1f1hF7WX/images-3.jpg" group-title="pelicula sd",MULTI PREMIER
 http://38.156.13.106:8888/play/a07o/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Hh3jt7j/descarga-8.jpg" group-title="pelicula sd",Sony Movies
 http://38.156.13.106:8888/play/a031/index.m3u8
@@ -287,31 +287,31 @@ http://38.156.13.106:8888/play/a06x/index.m3u8
 http://45.70.168.162:12367/play/a005/index.m3u8
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal1
 http://179.1.139.84:8000/play/a0du/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CHANNEL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Nj9jtqZ/images.jpg" group-title="pelicula sd",UNIVERSAL CHANNEL
 http://38.250.175.16:2220/play/a017/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal cinema
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Nj9jtqZ/images.jpg" group-title="pelicula sd",Universal cinema
 http://179.1.139.84:8000/play/a02o/index.m3u8
 #EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CINEMA
 http://38.250.175.16:2220/play/a01l/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL CRIME
+#EXTINF:-1 tvg-logo="https://i.ibb.co/99pMfW0x/descarga-2.png" group-title="pelicula sd",UNIVERSAL CRIME
 http://38.250.175.16:2220/play/a03q/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal comedy
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9mMZHCM/descarga-9.png" group-title="pelicula sd",Universal comedy
 http://179.1.139.84:8000/play/a02p/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal Comedy SD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9mMZHCM/descarga-9.png" group-title="pelicula sd",Universal Comedy SD
 http://45.224.150.120:8000/play/a0wf/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal premier
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPxcJ32k/descarga-4.png" group-title="pelicula sd",Universal premier
 http://179.1.139.84:8000/play/a02n/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Universal Premiere SD
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPxcJ32k/descarga-4.png" group-title="pelicula sd",Universal Premiere SD
 http://45.224.150.120:8000/play/a0r8/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL PREMIER
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jPxcJ32k/descarga-4.png" group-title="pelicula sd",UNIVERSAL PREMIER
 http://38.250.175.16:2220/play/a03l/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",UNIVERSAL REALITY
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qMMHwmbT/descarga-7.png" group-title="pelicula sd",UNIVERSAL REALITY
 http://38.250.175.16:2220/play/a03t/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qCjmbqQ/descarga-14.png" group-title="pelicula sd",Warner
 http://45.70.168.162:12367/play/a00c/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner Channel
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qCjmbqQ/descarga-14.png" group-title="pelicula sd",Warner Channel
 http://38.156.13.106:8888/play/a07a/index.m3u8
-#EXTINF:-1 tvg-logo="-" group-title="pelicula sd",Warner
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qCjmbqQ/descarga-14.png" group-title="pelicula sd",Warner
 http://45.190.187.183:8080/play/a1oe
 
 
